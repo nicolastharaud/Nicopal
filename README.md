@@ -1,149 +1,145 @@
 # Nicopal
 
-## Context
-**Nicopal** provides perceptually uniform and colour-vision-deficiency-friendly colour palettes for scientific data visualisation. Inspired by the work of **Fabio Crameri** [1], these palettes are designed to represent data as faithfully as possible, ensuring consistent interpretation across all observers, regardless of their colour vision. Their design follows the perceptual uniformity guidelines of **Peter Kovesi** [2] and uses the colour-vision deficiency simulation model of **Machado et al.** [3]. They are also part of the broader effort, initiated as early as 2004 by **Light & Bartlein** [4], to move away from rainbow-type colourmaps, which are known to introduce perceptual artefacts and mislead interpretation.
+## 1. Context
+**Nicopal** provides perceptually uniform and colour-vision-deficiency-friendly colour palettes for scientific data visualisation. Inspired by the work of **Fabio Crameri** [1], these palettes are designed to represent data as faithfully as possible. They comprise both palettes specifically developed for particular types of colour vision deficiency and palettes that are perceptually accessible across the full spectrum of colour vision. Their design follows the perceptual uniformity guidelines of **Peter Kovesi** [2] and uses the colour-vision deficiency simulation model of **Machado et al.** [3]. They are also part of the broader effort, initiated as early as 2004 by **Light & Bartlein** [4], to move away from rainbow-type colourmaps, which are known to introduce perceptual artefacts and mislead interpretation.
 
-These palettes can be used as a drop-in complement to the [colour-vision deficiencies](https://matplotlib.org/stable/users/explain/colors/colormaps.html#color-vision-deficiencies) section of Matplotlib. For more context on colourmap best practices, see the [colourmap selection flowchart](https://s-ink.org/colour-map-guideline) and the [Matplotlib colormaps documentation](https://matplotlib.org/stable/users/explain/colors/colormaps.html).
+However, this package offers you the possibility to easily manipulate colourmaps with practical functions to design your best scientific colour-blind-friendly figures! For more context on colourmap best practices, see the [colourmap selection flowchart](https://s-ink.org/colour-map-guideline) and the work of [Masataka Okabe & Kei Ito](https://jfly.uni-koeln.de/color/).
 
-*Developed by a protanope (red colour deficiency) student, for everyone.*
-
----
-
-# I. Installation
-
-In a Python console or terminal :
-
-`pip install nicopal`             # Standard installation      
-`pip install nicopal'[advanced]'` # Advanced installation
-
-The advanced installation includes `scipy` and `cartopy`, which are only required for `pal_demo_advanced` (see Section 9).
+*Developed by a protanope (red colour deficiency) PhD student, for everyone.*
 
 ---
 
-# II. Usage
+## 2. Installation
 
-### 0. Loading the package
+In a Python console or terminal:
+
+```bash
+pip install nicopal             
+```
+
+---
+
+## 3. Usage
+
+### 3.0 Nicopal palettes
+
+| Type | Name |
+|:---:|:---|
+| Sequential | `Arsenic` - `Boron` - `Carbon` - `Caesium` - `Chlorine` - `Iodine` - `Iridium` - `Krypton` - `Magnesium` - `Manganese` - `Neon` - `Nitrogen` - `Oxygen` - `Radium` - `Selenium` - `Silver` - `Tin` - `Uranium` - `Xenon` - `Zinc` |
+| Diverging | `Cobalt` - `Hydrogen` - `Iron` - `Mercury` - `Nickel` - `Osmium` - `Rubidium` - `Silicon` - `Sulfur` - `Vanadium` |
+| Other | `Lithium` - `Sodium` |
+
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/Nicopal_palettes.png" alt="Nicopal Palettes" width="500">
+
+---
+
+### 3.1 Loading the package
 
 `import nicopal as ncp`
 
 ---
 
-### 1. Display the package version
+### 3.2 Basic functions
 
-`print(ncp.version)`
+| Function | Description |
+|---|---|
+| `ncp.version` | Displays the package version and information. |
+| `ncp.pal_test()` | Checks that all palettes load correctly. |
+| `ncp.pal_list()` | Returns the list of available palettes. |
+| `ncp.pal_hex("Carbon", N=10)` | Returns a list of HEX colour codes. |
 
-Displays the version and some information about the package.
-
----
-
-### 2. Quickly test all palettes
-
-`ncp.pal_test()`
-
-Checks that all palettes load correctly and displays a confirmation message if everything is valid.
+For more information on HEX colour formats, see the [Matplotlib documentation](https://matplotlib.org/stable/users/explain/colors/colors.html#color-formats).  
 
 ---
 
-### 3. List available palettes
+### 3.3 Visualising palettes
 
-`ncp.pal_list()`
+| Function | Description |
+|---|---|
+| `ncp.pal_show("Vanadium")` | Displays a gradient of the chosen palette. |
+| `ncp.pal_all()` | Displays all available palettes with their names. |
+| `ncp.pal_demo("Radium")` | Displays various types of plots using the specified colour palette. |
+| `ncp.pal_demo_advanced("Osmium")` | Includes additional visualisations, such as map-based examples. |  
 
-Returns a sorted list of all available palette names.
+The advanced demonstration requires `scipy` and `cartopy`. Install them using: `pip install nicopal'[advanced]'`      
+These dependencies are optional and are not required for standard Nicopal functionality.
 
----
+*Examples*: Results of ncp.pal_all(), ncp.pal_demo("Radium") and ncp.pal_demo_advanced("Osmium"), respectively.  
 
-### 4. Visualize a palette
-
-`ncp.pal_show("Lithium")`
-
-Displays a gradient of the chosen palette.
-`pal_show` can be used with any palette from `pal_list()`.
-
----
-
-### 5. Visualize all palettes
-
-`ncp.pal_all()`
-
-Displays all palettes and their associated names (see Section 11).  
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/visualising_palettes.svg" alt="Nicopal Palettes" width="700">
 
 ---
 
-### 6. Load a palette as a list of HEX colours
+### 3.4 Use a palette as a colourmap
 
-`ncp.pal_hex("Lithium")`         # all stored colours     
-`ncp.pal_hex("Lithium", N=10)`   # resample to exactly 10 colours  
+#### Basic usage
 
-Returns the palette as a list of HEX color codes (e.g. `['#1a2b3c', ...]`).
-See the [Matplotlib colour formats documentation](https://matplotlib.org/stable/users/explain/colors/colors.html#color-formats) for details on how to use these strings.
+`cmap   = ncp.pal("Xenon")`      
 
----
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/xenon.svg" alt="Nicopal Palettes" width="300">
 
-### 7. Use a palette as a colormap
+#### Reversing a colourmap  
+  
+`cmap_r = ncp.pal("Xenon_r")`                     
+`cmap_r = ncp.pal("Xenon", reverse=True)`     
 
-`colormap   = ncp.pal("Lithium")`                 # normal order                 
-`colormap_r = ncp.pal("Lithium", reverse=True)`   # reversed via parameter     
-`colormap_r = ncp.pal("Lithium_r")`               # reversed via '_r' suffix     
-`colormap_r = ncp.pal("Lithium_r").reversed()`    # reversed via Matplotlib native method      
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/xenon_r.svg" alt="Nicopal Palettes" width="300">
 
-`ax.contourf(x, y, z, cmap = colormap)`
+#### Dark or Light centre for diverging palettes
 
-> Palette names are **case-insensitive**: `"lithium"`, `"Lithium"` and `"LITHIUM"` all work.  
-> `ax.contourf` can be replaced by any other Matplotlib function that accepts a colormap.  
-> `x`, `y` and `z` are your data to visualise.
+`cmap   = ncp.pal("Nickel", center="Dark")`   
+`cmap   = ncp.pal("Nickel", center="Light")`  
 
-For more information on reversing and manipulating colormaps, see the [Matplotlib colormap manipulation guide](https://matplotlib.org/stable/users/explain/colors/colormap-manipulation.html#reversing-a-colormap).
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/nickel_d.svg" alt="Nicopal Palettes" width="300">   
 
----
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/nickel_l.svg" alt="Nicopal Palettes" width="300">
 
-### 8. Extract colors from a palette
 
-`sample = ncp.pal_sample("Carbon", 6)`   
-`x = ["A", "B", "C", "D", "E", "F"]`   
-`y = [3, 7, 5, 6, 4, 8]`   
-`plt.bar(x, y, color = sample)`   
-`plt.show()`   
+**Additional information**
 
-Returns `n` discrete colors extracted evenly from the palette.
+> Palette names are **case-insensitive**: `"radium"`, `"Radium"` and `"RADIUM"` all work.  
+> Center names are also **case-insensitive**: `"Dark"`, `"d"`, `"D"`, `"Black"`, `"k"`, `"K"`, `"Light"`, `"l"`, `"L"`, `"White"`, `"w"`, `"W"` all work.
+
+For more information on reversing and manipulating colourmaps, see the [Matplotlib colourmap manipulation guide](https://matplotlib.org/stable/users/explain/colors/colormap-manipulation.html#reversing-a-colormap).
 
 ---
 
-### 9. Palette demonstration
+### 3.5 Useful functions
 
-`ncp.pal_demo("Selenium")`          
-`ncp.pal_demo_advanced("Selenium")`
+| Function | Description |
+|---|---|
+| `ncp.pal_multiseq("Oxygen", "Silver")` | Combines two sequential palettes to create a multisequential colourmap. |
+| `ncp.pal_sample("Carbon", 6)` | Extracts `n` evenly spaced discrete colours from a palette. |
+| `ncp.pal_badge()` | Displays an overview of palette accessibility badges and their explanations. |
+| `ncp.pal_badge("Zinc")` | Displays the accessibility badge for a specific palette. |
 
-Displays various types of plots using the specified color palette. The function `pal_demo_advanced` requires two additional optional libraries (`scipy` and `cartopy`), which enable visualizing the effect of a palette on maps. These two libraries are optional and not required when installing the package; however, they can be installed directly during package installation using the command `pip install 'nicopal[advanced]'`. 
+*Examples*:
 
----
+Multisequential palette:  
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/multiseq_oxy_sil.svg" alt="Nicopal Palettes" width="300">
 
-### 10. Palette badge 
+Sampled colour map:
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <pre><code class="language-python">import nicopal as ncp
+import matplotlib.pyplot as plt
+x = ["A", "B", "C", "D", "E", "F"]
+y = [3, 7, 5, 6, 4, 8]
+sample = ncp.pal_sample("Carbon", 6)
+plt.bar(x, y, color=sample)
+plt.show()</code></pre>
+    </td>
+    <td width="40%" valign="middle" align="center">
+      <img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/pal_sample.svg" alt="Nicopal palette sample" width="250">
+    </td>
+  </tr>
+</table>
 
-Display the badge and its explanation for Nicopal's sequential colour palettes.     
 
-`ncp.pal_badge()`        # For all sequential palettes  
-`ncp.pal_badge("Zinc")`  # For a single palette  
-
-The current badge system is available only for sequential colour palettes.   
-
----
-
-### 11. Palette names
-
-`Arsenic` | `Boron` | `Carbon` | `Cesium` | `Chlorine` | `Cobalt` | `Hydrogen`| `Iodine` | `Iridium` | `Iron` | `Krypton`| `Lithium` | `Magnesium` | `Manganese` | `Mercury` | `Neon` | `Nickel` | `Nitrogen` | `Osmium` | `Oxygen` | `Radium` | `Rubidium` | `Selenium` | `Silicon` | `Silver` | `Sodium` | `Sulfur` | `Tin` | `Uranium` | `Vanadium` | `Xenon`| `Zinc` |
-
-> All names are case-insensitive. The `_r` suffix reverses any palette (e.g. `"Lithium_r"`).
-
-![Nicopal Palettes](https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/Nicopal_palettes.png)
-
----
-
-# III. Methodology 
-
-Documentation in progress...
 
 ***************************************************************** 
-#### Bibliography : 
+## 4. Bibliography : 
 
 [1] Crameri, F., Shephard, G.E. & Heron, P.J. 2020. 'The Misuse of Colour in Science Communication'.
 Nature Communications 11(1): 5444. doi:10.1038/s41467-020-19160-7. 
@@ -164,7 +160,7 @@ AGU, 85(40), 385–391, doi:10.1029/2004EO400002.
 
 *****************************************************************
 
-### Citation
+## 5. Citation
 
 If you use Nicopal in scientific publications, please cite the package.
 
