@@ -1,5 +1,5 @@
 # Nicopal   
-[![PyPI version](https://img.shields.io/pypi/v/nicopal)](https://pypi.org/project/nicopal/)
+[![PyPI version](https://img.shields.io/pypi/v/nicopal?cacheSeconds=60)](https://pypi.org/project/nicopal/)
 ![Python](https://img.shields.io/pypi/pyversions/nicopal)
 [![License](https://img.shields.io/pypi/l/nicopal)](https://github.com/nicolastharaud/Nicopal/blob/main/LICENSE)
 
