@@ -1,7 +1,8 @@
-# Nicopal  
+# Nicopal   
 [![PyPI version](https://img.shields.io/pypi/v/nicopal)](https://pypi.org/project/nicopal/)
 ![Python](https://img.shields.io/pypi/pyversions/nicopal)
 [![License](https://img.shields.io/pypi/l/nicopal)](https://github.com/nicolastharaud/Nicopal/blob/main/LICENSE)
+
 
 ## 1. Context
 **Nicopal** provides perceptually uniform and colour-vision-deficiency-friendly colour palettes for scientific data visualisation. Inspired by the work of **Fabio Crameri** [1], these palettes are designed to represent data as faithfully as possible. They comprise both palettes specifically developed for particular types of colour vision deficiency and palettes that are perceptually accessible across the full spectrum of colour vision. Their design follows the perceptual uniformity guidelines of **Peter Kovesi** [2] and uses the colour-vision deficiency simulation model of **Machado et al.** [3]. They are also part of the broader effort, initiated as early as 2004 by **Light & Bartlein** [4], to move away from rainbow-type colourmaps, which are known to introduce perceptual artefacts and mislead interpretation.
@@ -65,7 +66,7 @@ For more information on HEX colour formats, see the [Matplotlib documentation](h
 The advanced demonstration requires `scipy` and `cartopy`. Install them using: `pip install nicopal'[advanced]'`      
 These dependencies are optional and are not required for standard Nicopal functionality.
 
-*Examples*: Results of ncp.pal_all(), ncp.pal_demo("Radium") and ncp.pal_demo_advanced("Osmium"), respectively.  
+**Examples**: Results of ncp.pal_all(), ncp.pal_demo("Radium") and ncp.pal_demo_advanced("Osmium"), respectively.  
 
 <img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/visualising_palettes.svg" alt="Nicopal Palettes" width="700">
 
@@ -91,8 +92,8 @@ These dependencies are optional and are not required for standard Nicopal functi
 `cmap   = ncp.pal("Nickel", center="Dark")`   
 `cmap   = ncp.pal("Nickel", center="Light")`  
 
-<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/nickel_d.svg" alt="Nicopal Palettes" width="300">   
-
+<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/nickel_d.svg" alt="Nicopal Palettes" width="300">     
+  
 <img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/nickel_l.svg" alt="Nicopal Palettes" width="300">
 
 
@@ -114,7 +115,7 @@ For more information on reversing and manipulating colourmaps, see the [Matplotl
 | `ncp.pal_badge()` | Displays an overview of palette accessibility badges and their explanations. |
 | `ncp.pal_badge("Zinc")` | Displays the accessibility badge for a specific palette. |
 
-*Examples*:
+**Examples**:
 
 Multisequential palette:  
 <img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/multiseq_oxy_sil.svg" alt="Nicopal Palettes" width="300">
