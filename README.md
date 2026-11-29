@@ -29,8 +29,6 @@ pip install nicopal
 | Diverging | `Cobalt` - `Hydrogen` - `Iron` - `Mercury` - `Nickel` - `Osmium` - `Rubidium` - `Silicon` - `Sulfur` - `Vanadium` |
 | Other | `Lithium` - `Sodium` |
 
-<img src="https://raw.githubusercontent.com/nicolastharaud/Nicopal/main/figures/Nicopal_palettes.png" alt="Nicopal Palettes" width="500">
-
 ---
 
 ### 3.1 Loading the package
