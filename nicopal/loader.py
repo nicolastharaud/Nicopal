@@ -12,7 +12,7 @@ Created on Thu Mar  5 10:34:46 2026
 import json
 import pickle
 import importlib.resources as pkg_resources
-from .exceptions import PaletteNotFoundError
+from .exceptions import Error
 
 
 def _normalize_name(name):
@@ -20,18 +20,21 @@ def _normalize_name(name):
     if stripped.lower().endswith("_r"):
         stripped = stripped[:-2]
     return stripped
-
-
+    
 def find_file(palette_name, suffix):
     needle = palette_name.lower()
     files = pkg_resources.contents("nicopal.data")
+    if needle.endswith("_linv"):
+        needle = needle[:-5]
+        suffix = suffix.replace(".", "_Linv.", 1)
+    expected = (needle + suffix).lower()
     for f in files:
-        if needle in f.lower() and f.endswith(suffix):
+        filename = f.split("_", 1)[-1].lower()
+        if filename == expected:
             return f
-    raise PaletteNotFoundError(
-        f"Palette '{palette_name}' not found. "
+    raise Error(
+        f"Palette '{palette_name}' not found. \n"
         "Use ncp.pal_list() to see available palettes.")
-
 
 def load_hex(name):
     clean = _normalize_name(name)

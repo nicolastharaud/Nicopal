@@ -49,7 +49,37 @@ def pal_hex(name, N=None):
 
 
 # --- Palette as a matplotlib colormap
-def pal(name, N=256, reverse=False):
+_DIVERGENT_PALETTES = {"cobalt": "light", "iron": "light", "mercury": "light", 
+                       "sulfur": "light", "vanadium": "light", "hydrogen": "dark", 
+                       "nickel": "dark", "osmium": "dark", "rubidium": "dark", 
+                       "silicon": "dark"}
+_CENTER_ALIASES = {"dark": "dark", "d": "dark", "k": "dark", "black": "dark", 
+                   "light": "light", "l": "light", "w": "light", "white": "light"}
+
+def _resolve_center(name, center=None):
+    base_name, _ = _parse_name(name)
+    is_linv = base_name.lower().endswith("_linv")
+    palette_name = base_name[:-5] if is_linv else base_name
+    palette_key = palette_name.lower()
+    if palette_key not in _DIVERGENT_PALETTES:
+        if center is not None:
+            raise ValueError(
+            f"{palette_name} is not a divergent palette! \n"
+            "The 'center' argument can only be used with divergent palettes.")
+        return name
+    if center is None:
+        return name
+    if not isinstance(center, str) or center.lower() not in _CENTER_ALIASES:
+        raise ValueError("center must be 'dark', 'd', 'D', 'k', 'black', "
+                         "'light', 'l', 'L', 'w' or 'white'.")
+    requested_center = _CENTER_ALIASES[center.lower()]
+    default_center = _DIVERGENT_PALETTES[palette_key]
+    use_linv = requested_center != default_center
+    canonical_name = palette_name.capitalize()
+    return f"{canonical_name}_Linv" if use_linv else canonical_name
+
+def pal(name, N=256, reverse=False, center=None):
+    name = _resolve_center(name, center=center)
     return _build_cmap(name, N=N, reverse=reverse)
 
 
@@ -58,8 +88,7 @@ def pal_list():
     files = pkg_resources.contents("nicopal.data")
     palettes = set()
     for f in files:
-        if f.endswith("_hex.json"):
-            # file names follow the pattern  NNN_PaletteName_hex.json
+        if f.endswith("_hex.json") and "_Linv" not in f:
             name = f.split("_", 1)[1].removesuffix("_hex.json")
             palettes.add(name)
     return sorted(list(palettes))
@@ -67,27 +96,20 @@ def pal_list():
 
 # --- Visualize a palette
 def pal_show(name, N=256):
-
     with use_nunito():
-
         colmap = _build_cmap(name, N=N)
         base_name, _ = _parse_name(name)
-
         gradient = np.linspace(0, 1, N).reshape(1, -1)
         discrete = np.arange(8).reshape(1, -1)
-
         fig, ax = plt.subplots(figsize=(8, 3))
-
         ax.set_xlim(0, 1)
         ax.set_ylim(0, 1)
         ax.axis("off")
         ax.text(0.5, 0.8, base_name, ha="center", va="center", fontsize=40, fontweight="bold")
-
         x0     = 0.05
         y0     = 0.08
         width  = 0.90
         height = 0.55
-
         clip = FancyBboxPatch((x0, y0), width, height, boxstyle="round,pad=0.00,rounding_size=0.04", 
                               lw=0, facecolor="none", transform=ax.transAxes)
         ax.add_patch(clip)
@@ -98,11 +120,9 @@ def pal_show(name, N=256):
                         interpolation="nearest", transform=ax.transAxes, zorder=1)
         im2.set_clim(0, 7)
         im2.set_clip_path(clip)
-
         for i in range(1, 8):
             x = x0 + width * i / 8
             ax.plot([x, x], [y0, y0 + height / 2], color="white", lw=0, transform=ax.transAxes, zorder=2)
-
         plt.tight_layout()
         plt.show()
 
@@ -169,7 +189,48 @@ def pal_sample(name, n, reverse=False):
     colmap = _build_cmap(name, N=n, reverse=reverse)
     return [colmap(i / (n - 1)) for i in range(n)]
 
+# --- Create a multisequential palette
+def pal_multiseq(name1, name2, N=256, reverse1=False, reverse2=False):
+    sequential = {
+        "arsenic", "boron", "carbon", "caesium", "chlorine",
+        "iodine", "iridium", "krypton", "magnesium", "manganese",
+        "neon", "nitrogen", "oxygen", "radium", "selenium",
+        "silver", "tin", "uranium", "xenon", "zinc"}
+    base1, auto_reverse1 = _parse_name(name1)
+    base2, auto_reverse2 = _parse_name(name2)
+    if base1.lower() not in sequential:
+        raise ValueError(f"{name1} is not a sequential palette!")
+    if base2.lower() not in sequential:
+        raise ValueError(f"{name2} is not a sequential palette!")
 
+    colors1 = np.array([mcolors.to_rgb(c) for c in load_hex(base1)])
+    colors2 = np.array([mcolors.to_rgb(c) for c in load_hex(base2)])
+
+    if reverse1 or auto_reverse1:
+        colors1 = colors1[::-1]
+    if reverse2 or auto_reverse2:
+        colors2 = colors2[::-1]
+    pos1 = np.linspace(0, 0.5, len(colors1))
+    pos2 = np.linspace(0.5, 1, len(colors2))[1:]
+    positions = np.concatenate([pos1, pos2])
+    colors = np.vstack([colors1, colors2[1:]])
+    midpoint = 0.5
+    cdict = {}
+    for i, channel in enumerate(["red", "green", "blue"]):
+        segment = []
+        for x, color in zip(positions, colors):
+            value = color[i]
+            if np.isclose(x, midpoint):
+                segment.append((x, colors1[-1, i], colors2[0, i]))
+            else:
+                segment.append((x, value, value))
+        cdict[channel] = segment
+    cmap_name = f"{base1}_{base2}_multiseq"
+    return LinearSegmentedColormap(cmap_name, cdict, N=N)
+
+
+
+### ========================= PAL DEMO ============================== ###
 # --- Show a demonstration of a few figures using the palette
 def pal_demo(name):
 
@@ -540,30 +601,38 @@ def pal_demo_advanced(name):
         plt.show()
         
 # --- Return the associated colormap validation badge
-# --- Only available for sequential colormaps yet
-
 _PAL_BADGES = {
-    "arsenic": "R-G Robust",
-    "boron": "B-Y Robust",
-    "carbon": "Universal",
-    "cesium": "B-Y Robust",
-    "chlorine": "Universal",
-    "iodine": "Universal",
-    "iridium": "Optimal",
-    "krypton": "Universal",
+    "arsenic":   "R-G Robust",
+    "boron":     "B-Y Robust",
+    "carbon":    "Optimal",
+    "caesium":   "B-Y Robust",
+    "chlorine":  "Optimal",
+    "iodine":    "Universal",
+    "iridium":   "Optimal",
+    "krypton":   "Universal",
     "magnesium": "Optimal",
     "manganese": "Optimal",
-    "neon": "Universal",
-    "nitrogen": "R-G Robust",
-    "oxygen": "Universal",
-    "radium": "Universal",
-    "selenium": "Universal",
-    "silver": "Universal",
-    "tin": "Universal",
-    "uranium": "Universal",
-    "xenon": "Universal",
-    "zinc": "Universal",
-}
+    "neon":      "Universal",
+    "nitrogen":  "R-G Robust",
+    "oxygen":    "Universal",
+    "radium":    "Optimal",
+    "selenium":  "Universal",
+    "silver":    "Universal",
+    "tin":       "Universal",
+    "uranium":   "Universal",
+    "xenon":     "Universal",
+    "zinc":      "Universal",
+    
+    "cobalt":    "B-Y Robust",
+    "hydrogen":  "Universal",
+    "iron":      "B-Y Robust",
+    "mercury":   "Optimal",
+    "nickel":    "Optimal",
+    "osmium":    "Optimal",
+    "rubidium":  "Universal",
+    "silicon":   "B-Y Robust",
+    "sulfur":    "Red Robust Only",
+    "vanadium":  "Optimal"}
 
 
 _BADGE_DESCRIPTIONS = {
@@ -571,14 +640,11 @@ _BADGE_DESCRIPTIONS = {
     "Non-inclusive": "Not colorblind-friendly",
     "B-Y Robust": "Blue–yellow friendly but problematic for red–green deficiency",
     "R-G Robust": "Red–green friendly but problematic for blue–yellow deficiency",
-    "Optimal": "Suitable for all moderate types of color-vision deficiency but inadequate for severe or dichromatic cases",
-    "Universal": "Fully colorblind-inclusive across all types of color-vision deficiency",
-}
+    "Optimal": "Suitable for all moderate types of color-vision deficiency but inadequate for severe cases",
+    "Universal": "Fully colorblind-inclusive across all types of color-vision deficiency"}
 
 
 def pal_badge(name=None):
-    """Display the validation badge associated with sequential colormaps."""
-
     line = f"{'Palette':<14}{'Badge':<14}"
 
     print()
@@ -595,17 +661,12 @@ def pal_badge(name=None):
         if name not in _PAL_BADGES:
             raise ValueError(
                 f"Unknown palette '{name}'. "
-                f"Available palettes: {', '.join(sorted(_PAL_BADGES.keys()))}"
-            )
+                f"Available palettes: {', '.join(sorted(_PAL_BADGES.keys()))}")
 
         items = [(name, _PAL_BADGES[name])]
 
     for pal, badge in items:
         print(f"{pal.capitalize():<14}{badge:<14}")
-
-    # ------------------------------------------------------------------
-    # Badge definitions
-    # ------------------------------------------------------------------
 
     print()
     print(" ", "-" * 78)
@@ -617,17 +678,10 @@ def pal_badge(name=None):
 
     print(" ", "-" * 78)
 
-    # ------------------------------------------------------------------
-    # Scoring methodology
-    # Only applicable to sequential colormaps
-    # ------------------------------------------------------------------
-
     print()
     print(" ", "-" * 63)
     print("  Notes")
     print(" ", "-" * 63)
-    print("  + The current scoring system is only available for sequential")
-    print("    colour palettes.")
     print("  + The methodology and validation of these badges are currently")
     print("    being prepared for publication.")
     print(" ", "-" * 63)
