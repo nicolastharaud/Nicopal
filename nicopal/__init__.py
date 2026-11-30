@@ -14,7 +14,7 @@ from .palettes import pal_hex, pal, pal_list, pal_show, pal_test
 from .palettes import pal_gallery, pal_all, pal_sample, pal_demo 
 from .palettes import pal_demo_advanced, pal_badge, pal_multiseq
 
-# Historique :
+# History :
 # ------------  
 # pal               -> v0.1.0 --> v0.9.0
 # pal_hex           -> v0.1.0

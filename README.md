@@ -1,7 +1,8 @@
 # Nicopal   
 [![PyPI](https://img.shields.io/pypi/v/nicopal)](https://pypi.org/project/nicopal/)
 ![Python](https://img.shields.io/pypi/pyversions/nicopal)
-[![License](https://img.shields.io/pypi/l/nicopal)](https://github.com/nicolastharaud/Nicopal/blob/main/LICENSE)
+[![License](https://img.shields.io/pypi/l/nicopal)](https://github.com/nicolastharaud/Nicopal/blob/main/LICENSE.md)
+![Colorblind Friendly](https://img.shields.io/badge/colorblind-friendly-CC79A7)
 
 
 ## 1. Context

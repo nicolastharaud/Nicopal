@@ -16,7 +16,7 @@ Nicopal Version Information
 version = """\
 +---------------------------------------------------+
 | Package  : Nicopal                                |
-| Version  : 0.9.4                                  |
+| Version  : 1.0.0                                  |
 | Author   : Nicolas Tharaud                        |
 | Mail     : nicolas.tharaud@lsce.ipsl.fr           |
 | Citation : This work uses the Nicopal colour      |
