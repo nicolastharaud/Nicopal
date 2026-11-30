@@ -10,5 +10,4 @@ Created on Wed Mar 11 01:56:39 2026
 """
 
 class Error(Exception):
-    """- Invalid Nicopal palette name"""
     pass

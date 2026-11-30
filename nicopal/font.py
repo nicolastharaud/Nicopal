@@ -17,14 +17,10 @@ _registered = False
 
 def use_nunito():
     global _registered
-
     if not _registered:
         fonts_dir = files("nicopal").joinpath("fonts")
-
         for font in fonts_dir.iterdir():
             if font.suffix == ".ttf":
                 font_manager.fontManager.addfont(str(font))
-
         _registered = True
-
     return plt.rc_context({"font.family": "Nunito"})

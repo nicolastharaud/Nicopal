@@ -229,9 +229,7 @@ def pal_multiseq(name1, name2, N=256, reverse1=False, reverse2=False):
     return LinearSegmentedColormap(cmap_name, cdict, N=N)
 
 
-
-### ========================= PAL DEMO ============================== ###
-# --- Show a demonstration of a few figures using the palette
+# --- pal demo show a demo with various plots
 def pal_demo(name):
 
     with use_nunito():
@@ -339,7 +337,7 @@ def pal_demo(name):
         #ax.set_title("Palette",fontsize=16,fontweight="bold")
         plt.show()
 
-# --- Show the same demo but with different graphs which needed the optional dependencies
+# --- Show the same demo but with different graphs using other packages (advanced)
 def pal_demo_advanced(name):
 
     try:
