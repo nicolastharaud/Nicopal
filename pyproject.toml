@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nicopal"
-version = "0.9.2"
+version = "0.9.4"
 description = "Colour palettes designed for everyone."
 readme = {file = "README.md", content-type = "text/markdown"}
 authors = [{name = "Nicolas Tharaud", email="n.tharaud6@gmail.com"}]
@@ -17,7 +17,7 @@ requires-python = ">=3.9"
 keywords = ["colour", "color", "colormap", "palette", "scientific", "visualization", "accessibility", "colorblind", "color-deficiency"]
 
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Science/Research",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3",
@@ -26,6 +26,8 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Topic :: Scientific/Engineering :: Visualization"]
 
 dependencies = ["matplotlib>=3.6", "numpy>=1.20"]
