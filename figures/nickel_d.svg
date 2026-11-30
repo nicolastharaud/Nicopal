@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-29T23:27:55.390328</dc:date>
+    <dc:date>2026-11-30T11:34:07.203788</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -39,36 +39,41 @@ L 7.2 111.6
 z
 " style="fill: none"/>
    </g>
-   <g clip-path="url(#p8d0a30b71d)">
+   <g clip-path="url(#p0b9dc7d455)">
     <image xlink:href="data:image/png;base64,
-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" id="imagef83ec045c3" transform="scale(1 -1) translate(0 -105)" x="7" y="-6.8" width="555" height="105"/>
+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" id="imagecea6b51a80" transform="scale(1 -1) translate(0 -98.64)" x="57" y="-10.16" width="455.04" height="98.64"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 57.186885 108.645283 
+L 57.186885 10.154717 
+L 11.744262 59.4 
+z
+" clip-path="url(#p0b9dc7d455)" style="fill: #fff290"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 511.613115 108.645283 
+L 511.613115 10.154717 
+L 557.055738 59.4 
+z
+" clip-path="url(#p0b9dc7d455)" style="fill: #c2fde9"/>
    </g>
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2"/>
-   <g id="patch_3">
-    <path d="M 7.2 111.6 
-L 7.2 7.2 
-" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_4">
-    <path d="M 561.6 111.6 
-L 561.6 7.2 
-" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
    <g id="patch_5">
-    <path d="M 7.2 111.6 
-L 561.6 111.6 
-" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="patch_6">
-    <path d="M 7.2 7.2 
-L 561.6 7.2 
-" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linejoin: miter; stroke-linecap: square"/>
+    <path d="M 57.186885 10.154717 
+L 511.613115 10.154717 
+L 557.055738 59.4 
+L 511.613115 108.645283 
+L 57.186885 108.645283 
+L 11.744262 59.4 
+L 57.186885 10.154717 
+z
+" clip-path="url(#p0b9dc7d455)" style="fill: none; stroke: #000000; stroke-width: 3; stroke-linejoin: miter"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p8d0a30b71d">
+  <clipPath id="p0b9dc7d455">
    <rect x="7.2" y="7.2" width="554.4" height="104.4"/>
   </clipPath>
  </defs>

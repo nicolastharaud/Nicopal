@@ -45,7 +45,7 @@ pip install nicopal
 
 | Function | Description |
 |---|---|
-| `ncp.version` | Displays the package version and information. |
+| `print(ncp.version)` | Displays the package version and information. |
 | `ncp.pal_test()` | Checks that all palettes load correctly. |
 | `ncp.pal_list()` | Returns the list of available palettes. |
 | `ncp.pal_hex("Carbon", N=10)` | Returns a list of HEX colour codes. |
@@ -99,7 +99,7 @@ These dependencies are optional and are not required for standard Nicopal functi
 
 **Additional information**
 
-> Palette names are **case-insensitive**: `"radium"`, `"Radium"` and `"RADIUM"` all work.  
+> Palette names are **case-insensitive**: `"xenon"`, `"Xenon"` and `"XENON"` all work.  
 > Center names are also **case-insensitive**: `"Dark"`, `"d"`, `"D"`, `"Black"`, `"k"`, `"K"`, `"Light"`, `"l"`, `"L"`, `"White"`, `"w"`, `"W"` all work.
 
 For more information on reversing and manipulating colourmaps, see the [Matplotlib colourmap manipulation guide](https://matplotlib.org/stable/users/explain/colors/colormap-manipulation.html#reversing-a-colormap).
