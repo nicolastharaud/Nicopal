@@ -1,0 +1,104 @@
+GIMP Palette
+Name: hydrogen_dark 100 Swatches
+Columns: 1
+#
+169 234 254	hydrogen_dark-1 #A9EAFE
+161 227 249	hydrogen_dark-4 #A1E3F9
+160 223 243	hydrogen_dark-6 #A0DFF3
+156 215 234	hydrogen_dark-9 #9CD7EA
+153 210 229	hydrogen_dark-11 #99D2E5
+147 203 222	hydrogen_dark-14 #93CBDE
+144 198 217	hydrogen_dark-16 #90C6D9
+138 191 211	hydrogen_dark-19 #8ABFD3
+133 185 205	hydrogen_dark-22 #85B9CD
+129 180 201	hydrogen_dark-24 #81B4C9
+124 174 195	hydrogen_dark-27 #7CAEC3
+120 170 192	hydrogen_dark-29 #78AAC0
+115 164 187	hydrogen_dark-32 #73A4BB
+111 160 183	hydrogen_dark-34 #6FA0B7
+106 155 178	hydrogen_dark-37 #6A9BB2
+101 149 173	hydrogen_dark-40 #6595AD
+ 98 146 170	hydrogen_dark-42 #6292AA
+ 93 141 166	hydrogen_dark-45 #5D8DA6
+ 90 138 162	hydrogen_dark-47 #5A8AA2
+ 86 133 158	hydrogen_dark-50 #56859E
+ 82 128 153	hydrogen_dark-53 #528099
+ 79 125 150	hydrogen_dark-55 #4F7D96
+ 75 120 146	hydrogen_dark-58 #4B7892
+ 72 117 143	hydrogen_dark-60 #48758F
+ 68 113 138	hydrogen_dark-63 #44718A
+ 66 109 135	hydrogen_dark-65 #426D87
+ 62 105 130	hydrogen_dark-68 #3E6982
+ 58 100 124	hydrogen_dark-71 #3A647C
+ 55  96 121	hydrogen_dark-73 #376079
+ 51  91 115	hydrogen_dark-76 #335B73
+ 48  88 111	hydrogen_dark-78 #30586F
+ 44  82 106	hydrogen_dark-81 #2C526A
+ 42  79 101	hydrogen_dark-83 #2A4F65
+ 38  74  95	hydrogen_dark-86 #264A5F
+ 34  68  89	hydrogen_dark-89 #224459
+ 32  65  85	hydrogen_dark-91 #204155
+ 28  59  78	hydrogen_dark-94 #1C3B4E
+ 26  55  74	hydrogen_dark-96 #1A374A
+ 23  50  67	hydrogen_dark-99 #173243
+ 21  46  62	hydrogen_dark-101 #152E3E
+ 19  41  55	hydrogen_dark-104 #132937
+ 17  36  49	hydrogen_dark-107 #112431
+ 16  32  44	hydrogen_dark-109 #10202C
+ 14  27  37	hydrogen_dark-112 #0E1B25
+ 13  24  33	hydrogen_dark-114 #0D1821
+ 10  20  27	hydrogen_dark-117 #0A141B
+  8  18  23	hydrogen_dark-119 #081217
+  6  14  18	hydrogen_dark-122 #060E12
+  5  12  12	hydrogen_dark-125 #050C0C
+  6  11   8	hydrogen_dark-127 #060B08
+  9  11   4	hydrogen_dark-130 #090B04
+ 12  13   2	hydrogen_dark-132 #0C0D02
+ 18  17   1	hydrogen_dark-135 #121101
+ 23  21   3	hydrogen_dark-138 #171503
+ 27  24   4	hydrogen_dark-140 #1B1804
+ 31  28   8	hydrogen_dark-143 #1F1C08
+ 35  32  10	hydrogen_dark-145 #23200A
+ 40  37  13	hydrogen_dark-148 #28250D
+ 44  41  15	hydrogen_dark-150 #2C290F
+ 49  46  18	hydrogen_dark-153 #312E12
+ 55  52  20	hydrogen_dark-156 #373414
+ 59  55  22	hydrogen_dark-158 #3B3716
+ 65  61  24	hydrogen_dark-161 #413D18
+ 69  65  26	hydrogen_dark-163 #45411A
+ 75  70  28	hydrogen_dark-166 #4B461C
+ 79  74  29	hydrogen_dark-168 #4F4A1D
+ 85  80  32	hydrogen_dark-171 #555020
+ 91  85  34	hydrogen_dark-174 #5B5522
+ 95  89  35	hydrogen_dark-176 #5F5923
+100  94  37	hydrogen_dark-179 #645E25
+104  98  38	hydrogen_dark-181 #686226
+109 103  39	hydrogen_dark-184 #6D6727
+113 106  40	hydrogen_dark-186 #716A28
+118 111  41	hydrogen_dark-189 #766F29
+124 116  42	hydrogen_dark-192 #7C742A
+127 119  43	hydrogen_dark-194 #7F772B
+132 124  43	hydrogen_dark-197 #847C2B
+136 127  43	hydrogen_dark-199 #887F2B
+142 132  42	hydrogen_dark-202 #8E842A
+146 136  41	hydrogen_dark-204 #928829
+152 141  40	hydrogen_dark-207 #988D28
+158 146  38	hydrogen_dark-210 #9E9226
+162 149  36	hydrogen_dark-212 #A29524
+169 155  33	hydrogen_dark-215 #A99B21
+173 159  31	hydrogen_dark-217 #AD9F1F
+180 165  27	hydrogen_dark-220 #B4A51B
+188 171  23	hydrogen_dark-223 #BCAB17
+193 175  21	hydrogen_dark-225 #C1AF15
+201 182  17	hydrogen_dark-228 #C9B611
+206 187  14	hydrogen_dark-230 #CEBB0E
+214 194  11	hydrogen_dark-233 #D6C20B
+219 199  11	hydrogen_dark-235 #DBC70B
+228 207  16	hydrogen_dark-238 #E4CF10
+236 216  28	hydrogen_dark-241 #ECD81C
+241 221  41	hydrogen_dark-243 #F1DD29
+245 227  68	hydrogen_dark-246 #F5E344
+246 229  83	hydrogen_dark-248 #F6E553
+245 231 102	hydrogen_dark-251 #F5E766
+245 232 114	hydrogen_dark-253 #F5E872
+247 236 131	hydrogen_dark-256 #F7EC83

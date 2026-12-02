@@ -1,0 +1,104 @@
+GIMP Palette
+Name: mercury_light 100 Swatches
+Columns: 1
+#
+ 40   3   1	mercury_light-1 #280301
+ 46   9   5	mercury_light-4 #2E0905
+ 51  11   6	mercury_light-6 #330B06
+ 58  13   8	mercury_light-9 #3A0D08
+ 64  14   9	mercury_light-11 #400E09
+ 72  16  10	mercury_light-14 #48100A
+ 78  17  10	mercury_light-16 #4E110A
+ 87  18  11	mercury_light-19 #57120B
+ 97  19  12	mercury_light-22 #61130C
+103  20  13	mercury_light-24 #67140D
+114  21  16	mercury_light-27 #721510
+121  22  18	mercury_light-29 #791612
+132  23  22	mercury_light-32 #841716
+139  25  25	mercury_light-34 #8B1919
+149  27  31	mercury_light-37 #951B1F
+158  31  37	mercury_light-40 #9E1F25
+164  34  42	mercury_light-42 #A4222A
+172  39  48	mercury_light-45 #AC2730
+178  43  53	mercury_light-47 #B22B35
+185  49  59	mercury_light-50 #B9313B
+192  56  66	mercury_light-53 #C03842
+197  61  70	mercury_light-55 #C53D46
+202  69  76	mercury_light-58 #CA454C
+206  74  79	mercury_light-60 #CE4A4F
+210  81  85	mercury_light-63 #D25155
+213  87  89	mercury_light-65 #D55759
+217  95  94	mercury_light-68 #D95F5E
+220 104 100	mercury_light-71 #DC6864
+222 109 104	mercury_light-73 #DE6D68
+224 118 110	mercury_light-76 #E0766E
+225 124 114	mercury_light-78 #E17C72
+227 132 121	mercury_light-81 #E38479
+227 138 125	mercury_light-83 #E38A7D
+228 146 132	mercury_light-86 #E49284
+228 154 139	mercury_light-89 #E49A8B
+227 159 144	mercury_light-91 #E39F90
+227 166 151	mercury_light-94 #E3A697
+227 171 155	mercury_light-96 #E3AB9B
+226 177 162	mercury_light-99 #E2B1A2
+226 181 167	mercury_light-101 #E2B5A7
+225 187 173	mercury_light-104 #E1BBAD
+225 193 180	mercury_light-107 #E1C1B4
+225 197 185	mercury_light-109 #E1C5B9
+225 202 192	mercury_light-112 #E1CAC0
+225 206 196	mercury_light-114 #E1CEC4
+226 211 204	mercury_light-117 #E2D3CC
+227 215 209	mercury_light-119 #E3D7D1
+230 221 217	mercury_light-122 #E6DDD9
+235 229 226	mercury_light-125 #EBE5E2
+240 236 233	mercury_light-127 #F0ECE9
+239 237 234	mercury_light-130 #EFEDEA
+233 231 228	mercury_light-132 #E9E7E4
+225 222 219	mercury_light-135 #E1DEDB
+216 214 210	mercury_light-138 #D8D6D2
+210 209 205	mercury_light-140 #D2D1CD
+202 201 199	mercury_light-143 #CAC9C7
+197 196 195	mercury_light-145 #C5C4C3
+191 189 190	mercury_light-148 #BFBDBE
+187 185 187	mercury_light-150 #BBB9BB
+181 178 183	mercury_light-153 #B5B2B7
+174 173 179	mercury_light-156 #AEADB3
+170 169 177	mercury_light-158 #AAA9B1
+164 164 174	mercury_light-161 #A4A4AE
+160 160 172	mercury_light-163 #A0A0AC
+154 155 169	mercury_light-166 #9A9BA9
+151 151 167	mercury_light-168 #9797A7
+145 146 164	mercury_light-171 #9192A4
+140 141 161	mercury_light-174 #8C8DA1
+137 137 159	mercury_light-176 #89899F
+133 132 155	mercury_light-179 #85849B
+130 129 153	mercury_light-181 #828199
+126 123 149	mercury_light-184 #7E7B95
+123 120 147	mercury_light-186 #7B7893
+119 115 143	mercury_light-189 #77738F
+115 110 139	mercury_light-192 #736E8B
+112 107 136	mercury_light-194 #706B88
+107 102 132	mercury_light-197 #6B6684
+104  99 129	mercury_light-199 #686381
+ 99  94 125	mercury_light-202 #635E7D
+ 96  90 122	mercury_light-204 #605A7A
+ 92  85 119	mercury_light-207 #5C5577
+ 88  79 115	mercury_light-210 #584F73
+ 86  76 113	mercury_light-212 #564C71
+ 83  70 110	mercury_light-215 #53466E
+ 81  66 107	mercury_light-217 #51426B
+ 79  60 103	mercury_light-220 #4F3C67
+ 76  54  99	mercury_light-223 #4C3663
+ 75  50  96	mercury_light-225 #4B3260
+ 73  44  91	mercury_light-228 #492C5B
+ 72  40  87	mercury_light-230 #482857
+ 70  33  80	mercury_light-233 #462150
+ 69  29  76	mercury_light-235 #451D4C
+ 66  22  69	mercury_light-238 #421645
+ 63  16  61	mercury_light-241 #3F103D
+ 60  12  55	mercury_light-243 #3C0C37
+ 56   7  47	mercury_light-246 #38072F
+ 53   5  42	mercury_light-248 #35052A
+ 48   3  34	mercury_light-251 #300322
+ 45   2  30	mercury_light-253 #2D021E
+ 41   0  24	mercury_light-256 #290018

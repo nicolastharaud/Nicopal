@@ -1,0 +1,104 @@
+GIMP Palette
+Name: selenium 100 Swatches
+Columns: 1
+#
+  0  26  42	selenium-1 #001A2A
+  0  29  45	selenium-4 #001D2D
+  0  31  48	selenium-6 #001F30
+  1  34  51	selenium-9 #012233
+  1  36  54	selenium-11 #012436
+  1  39  57	selenium-14 #012739
+  1  40  59	selenium-16 #01283B
+  1  43  63	selenium-19 #012B3F
+  2  46  66	selenium-22 #022E42
+  2  48  69	selenium-24 #023045
+  2  51  72	selenium-27 #023348
+  2  53  74	selenium-29 #02354A
+  2  56  78	selenium-32 #02384E
+  3  58  80	selenium-34 #033A50
+  4  61  83	selenium-37 #043D53
+  6  63  86	selenium-40 #063F56
+  7  65  87	selenium-42 #074157
+  8  68  90	selenium-45 #08445A
+  9  70  92	selenium-47 #09465C
+ 10  72  94	selenium-50 #0A485E
+ 12  75  96	selenium-53 #0C4B60
+ 13  77  98	selenium-55 #0D4D62
+ 15  79 100	selenium-58 #0F4F64
+ 16  81 101	selenium-60 #105165
+ 18  84 103	selenium-63 #125467
+ 19  85 104	selenium-65 #135568
+ 21  88 106	selenium-68 #15586A
+ 23  90 107	selenium-71 #175A6B
+ 24  92 108	selenium-73 #185C6C
+ 26  94 110	selenium-76 #1A5E6E
+ 27  96 111	selenium-78 #1B606F
+ 28  98 112	selenium-81 #1C6270
+ 29 100 113	selenium-83 #1D6471
+ 31 102 115	selenium-86 #1F6673
+ 32 104 116	selenium-89 #206874
+ 33 105 117	selenium-91 #216975
+ 34 108 118	selenium-94 #226C76
+ 35 109 119	selenium-96 #236D77
+ 36 111 120	selenium-99 #246F78
+ 37 113 121	selenium-101 #257179
+ 38 115 122	selenium-104 #26737A
+ 39 118 123	selenium-107 #27767B
+ 40 119 124	selenium-109 #28777C
+ 42 121 126	selenium-112 #2A797E
+ 43 123 127	selenium-114 #2B7B7F
+ 43 125 128	selenium-117 #2B7D80
+ 44 127 129	selenium-119 #2C7F81
+ 45 129 130	selenium-122 #2D8182
+ 45 131 131	selenium-125 #2D8383
+ 46 133 132	selenium-127 #2E8584
+ 47 135 133	selenium-130 #2F8785
+ 47 136 134	selenium-132 #2F8886
+ 48 139 136	selenium-135 #308B88
+ 49 141 137	selenium-138 #318D89
+ 49 143 138	selenium-140 #318F8A
+ 50 145 139	selenium-143 #32918B
+ 51 147 140	selenium-145 #33938C
+ 52 150 142	selenium-148 #34968E
+ 53 151 143	selenium-150 #35978F
+ 54 154 144	selenium-153 #369A90
+ 55 157 146	selenium-156 #379D92
+ 56 158 147	selenium-158 #389E93
+ 58 161 149	selenium-161 #3AA195
+ 59 163 150	selenium-163 #3BA396
+ 61 166 151	selenium-166 #3DA697
+ 63 168 152	selenium-168 #3FA898
+ 65 171 154	selenium-171 #41AB9A
+ 68 173 155	selenium-174 #44AD9B
+ 70 175 156	selenium-176 #46AF9C
+ 73 178 158	selenium-179 #49B29E
+ 76 180 159	selenium-181 #4CB49F
+ 80 183 161	selenium-184 #50B7A1
+ 83 185 162	selenium-186 #53B9A2
+ 87 188 164	selenium-189 #57BCA4
+ 93 191 166	selenium-192 #5DBFA6
+ 97 193 168	selenium-194 #61C1A8
+103 196 170	selenium-197 #67C4AA
+106 198 173	selenium-199 #6AC6AD
+110 201 177	selenium-202 #6EC9B1
+113 203 179	selenium-204 #71CBB3
+118 206 183	selenium-207 #76CEB7
+123 209 187	selenium-210 #7BD1BB
+127 211 190	selenium-212 #7FD3BE
+132 214 194	selenium-215 #84D6C2
+135 216 196	selenium-217 #87D8C4
+141 219 200	selenium-220 #8DDBC8
+146 222 204	selenium-223 #92DECC
+149 223 207	selenium-225 #95DFCF
+154 226 211	selenium-228 #9AE2D3
+158 228 213	selenium-230 #9EE4D5
+165 230 215	selenium-233 #A5E6D7
+169 232 216	selenium-235 #A9E8D8
+175 234 218	selenium-238 #AFEADA
+180 237 220	selenium-241 #B4EDDC
+184 238 221	selenium-243 #B8EEDD
+190 241 223	selenium-246 #BEF1DF
+193 242 224	selenium-248 #C1F2E0
+198 244 225	selenium-251 #C6F4E1
+202 246 226	selenium-253 #CAF6E2
+207 248 227	selenium-256 #CFF8E3

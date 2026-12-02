@@ -1,0 +1,104 @@
+GIMP Palette
+Name: hydrogen_light 100 Swatches
+Columns: 1
+#
+  0  36  51	hydrogen_light-1 #002433
+  0  40  58	hydrogen_light-4 #00283A
+  0  42  58	hydrogen_light-6 #002A3A
+  0  46  61	hydrogen_light-9 #002E3D
+  0  49  64	hydrogen_light-11 #003140
+  0  54  70	hydrogen_light-14 #003646
+  0  58  74	hydrogen_light-16 #003A4A
+  0  64  80	hydrogen_light-19 #004050
+  2  69  86	hydrogen_light-22 #024556
+  9  73  90	hydrogen_light-24 #09495A
+ 20  78  96	hydrogen_light-27 #144E60
+ 25  82 100	hydrogen_light-29 #195264
+ 33  87 106	hydrogen_light-32 #21576A
+ 37  90 110	hydrogen_light-34 #255A6E
+ 43  95 116	hydrogen_light-37 #2B5F74
+ 49 100 122	hydrogen_light-40 #31647A
+ 53 103 126	hydrogen_light-42 #35677E
+ 59 108 131	hydrogen_light-45 #3B6C83
+ 63 111 135	hydrogen_light-47 #3F6F87
+ 68 116 140	hydrogen_light-50 #44748C
+ 74 120 145	hydrogen_light-53 #4A7891
+ 77 123 148	hydrogen_light-55 #4D7B94
+ 82 128 153	hydrogen_light-58 #528099
+ 86 131 156	hydrogen_light-60 #56839C
+ 92 135 161	hydrogen_light-63 #5C87A1
+ 95 138 165	hydrogen_light-65 #5F8AA5
+101 143 170	hydrogen_light-68 #658FAA
+107 148 175	hydrogen_light-71 #6B94AF
+112 152 178	hydrogen_light-73 #7098B2
+118 157 184	hydrogen_light-76 #769DB8
+123 161 187	hydrogen_light-78 #7BA1BB
+130 167 193	hydrogen_light-81 #82A7C1
+135 170 196	hydrogen_light-83 #87AAC4
+142 176 202	hydrogen_light-86 #8EB0CA
+150 182 207	hydrogen_light-89 #96B6CF
+155 187 211	hydrogen_light-91 #9BBBD3
+163 193 216	hydrogen_light-94 #A3C1D8
+169 197 220	hydrogen_light-96 #A9C5DC
+178 204 225	hydrogen_light-99 #B2CCE1
+183 208 229	hydrogen_light-101 #B7D0E5
+192 214 234	hydrogen_light-104 #C0D6EA
+201 221 238	hydrogen_light-107 #C9DDEE
+207 225 241	hydrogen_light-109 #CFE1F1
+216 231 245	hydrogen_light-112 #D8E7F5
+222 235 247	hydrogen_light-114 #DEEBF7
+229 240 249	hydrogen_light-117 #E5F0F9
+234 243 249	hydrogen_light-119 #EAF3F9
+239 246 249	hydrogen_light-122 #EFF6F9
+243 248 248	hydrogen_light-125 #F3F8F8
+245 248 246	hydrogen_light-127 #F5F8F6
+246 248 242	hydrogen_light-130 #F6F8F2
+245 246 237	hydrogen_light-132 #F5F6ED
+243 242 229	hydrogen_light-135 #F3F2E5
+240 237 220	hydrogen_light-138 #F0EDDC
+237 233 214	hydrogen_light-140 #EDE9D6
+231 227 204	hydrogen_light-143 #E7E3CC
+228 222 197	hydrogen_light-145 #E4DEC5
+222 216 187	hydrogen_light-148 #DED8BB
+218 211 180	hydrogen_light-150 #DAD3B4
+211 204 170	hydrogen_light-153 #D3CCAA
+205 197 160	hydrogen_light-156 #CDC5A0
+201 193 153	hydrogen_light-158 #C9C199
+194 186 144	hydrogen_light-161 #C2BA90
+190 182 138	hydrogen_light-163 #BEB68A
+184 176 128	hydrogen_light-166 #B8B080
+180 171 122	hydrogen_light-168 #B4AB7A
+174 165 114	hydrogen_light-171 #AEA572
+168 159 105	hydrogen_light-174 #A89F69
+164 156  99	hydrogen_light-176 #A49C63
+159 150  91	hydrogen_light-179 #9F965B
+155 146  86	hydrogen_light-181 #9B9256
+150 141  77	hydrogen_light-184 #968D4D
+146 138  72	hydrogen_light-186 #928A48
+141 133  64	hydrogen_light-189 #8D8540
+136 128  56	hydrogen_light-192 #888038
+133 125  50	hydrogen_light-194 #857D32
+128 120  42	hydrogen_light-197 #80782A
+125 117  36	hydrogen_light-199 #7D7524
+120 113  25	hydrogen_light-202 #787119
+117 110  17	hydrogen_light-204 #756E11
+112 105   2	hydrogen_light-207 #706902
+107 100   0	hydrogen_light-210 #6B6400
+103  96   0	hydrogen_light-212 #676000
+ 98  91   0	hydrogen_light-215 #625B00
+ 94  88   0	hydrogen_light-217 #5E5800
+ 89  82   0	hydrogen_light-220 #595200
+ 84  77   0	hydrogen_light-223 #544D00
+ 80  73   0	hydrogen_light-225 #504900
+ 75  67   0	hydrogen_light-228 #4B4300
+ 72  64   0	hydrogen_light-230 #484000
+ 66  59   0	hydrogen_light-233 #423B00
+ 62  55   0	hydrogen_light-235 #3E3700
+ 57  50   0	hydrogen_light-238 #393200
+ 51  45   0	hydrogen_light-241 #332D00
+ 48  42   0	hydrogen_light-243 #302A00
+ 44  38   0	hydrogen_light-246 #2C2600
+ 41  35   0	hydrogen_light-248 #292300
+ 37  31   0	hydrogen_light-251 #251F00
+ 35  28   0	hydrogen_light-253 #231C00
+ 32  25   0	hydrogen_light-256 #201900

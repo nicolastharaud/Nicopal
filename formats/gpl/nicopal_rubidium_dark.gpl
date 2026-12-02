@@ -1,0 +1,104 @@
+GIMP Palette
+Name: rubidium_dark 100 Swatches
+Columns: 1
+#
+196 194 192	rubidium_dark-1 #C4C2C0
+191 190 190	rubidium_dark-4 #BFBEBE
+188 187 189	rubidium_dark-6 #BCBBBD
+183 183 187	rubidium_dark-9 #B7B7BB
+179 180 186	rubidium_dark-11 #B3B4BA
+174 176 185	rubidium_dark-14 #AEB0B9
+170 173 184	rubidium_dark-16 #AAADB8
+165 169 182	rubidium_dark-19 #A5A9B6
+160 165 181	rubidium_dark-22 #A0A5B5
+156 162 180	rubidium_dark-24 #9CA2B4
+151 158 178	rubidium_dark-27 #979EB2
+148 155 177	rubidium_dark-29 #949BB1
+143 150 176	rubidium_dark-32 #8F96B0
+139 147 174	rubidium_dark-34 #8B93AE
+135 143 173	rubidium_dark-37 #878FAD
+130 139 172	rubidium_dark-40 #828BAC
+127 136 171	rubidium_dark-42 #7F88AB
+122 132 170	rubidium_dark-45 #7A84AA
+119 129 169	rubidium_dark-47 #7781A9
+114 125 168	rubidium_dark-50 #727DA8
+110 121 166	rubidium_dark-53 #6E79A6
+106 118 164	rubidium_dark-55 #6A76A4
+102 113 160	rubidium_dark-58 #6671A0
+ 99 111 156	rubidium_dark-60 #636F9C
+ 95 107 151	rubidium_dark-63 #5F6B97
+ 92 104 146	rubidium_dark-65 #5C6892
+ 88 100 140	rubidium_dark-68 #58648C
+ 85  96 133	rubidium_dark-71 #556085
+ 82  93 129	rubidium_dark-73 #525D81
+ 78  89 122	rubidium_dark-76 #4E597A
+ 75  86 118	rubidium_dark-78 #4B5676
+ 70  81 111	rubidium_dark-81 #46516F
+ 67  78 107	rubidium_dark-83 #434E6B
+ 63  74 101	rubidium_dark-86 #3F4A65
+ 59  69  94	rubidium_dark-89 #3B455E
+ 56  66  90	rubidium_dark-91 #38425A
+ 52  61  83	rubidium_dark-94 #343D53
+ 50  58  79	rubidium_dark-96 #323A4F
+ 46  53  72	rubidium_dark-99 #2E3548
+ 43  50  67	rubidium_dark-101 #2B3243
+ 39  46  61	rubidium_dark-104 #272E3D
+ 36  41  54	rubidium_dark-107 #242936
+ 34  38  50	rubidium_dark-109 #222632
+ 30  34  43	rubidium_dark-112 #1E222B
+ 28  31  39	rubidium_dark-114 #1C1F27
+ 25  27  33	rubidium_dark-117 #191B21
+ 23  24  29	rubidium_dark-119 #17181D
+ 19  20  24	rubidium_dark-122 #131418
+ 15  16  18	rubidium_dark-125 #0F1012
+ 11  11  12	rubidium_dark-127 #0B0B0C
+ 12  11   9	rubidium_dark-130 #0C0B09
+ 16  15  13	rubidium_dark-132 #100F0D
+ 21  20  15	rubidium_dark-135 #15140F
+ 26  24  17	rubidium_dark-138 #1A1811
+ 28  26  19	rubidium_dark-140 #1C1A13
+ 32  29  21	rubidium_dark-143 #201D15
+ 36  32  22	rubidium_dark-145 #242016
+ 40  36  24	rubidium_dark-148 #282418
+ 44  38  26	rubidium_dark-150 #2C261A
+ 48  42  28	rubidium_dark-153 #302A1C
+ 54  46  30	rubidium_dark-156 #362E1E
+ 57  49  31	rubidium_dark-158 #39311F
+ 62  53  34	rubidium_dark-161 #3E3522
+ 65  56  35	rubidium_dark-163 #413823
+ 70  60  38	rubidium_dark-166 #463C26
+ 74  63  40	rubidium_dark-168 #4A3F28
+ 78  68  43	rubidium_dark-171 #4E442B
+ 83  72  46	rubidium_dark-174 #53482E
+ 86  75  48	rubidium_dark-176 #564B30
+ 90  80  52	rubidium_dark-179 #5A5034
+ 93  83  54	rubidium_dark-181 #5D5336
+ 97  87  58	rubidium_dark-184 #61573A
+ 99  90  60	rubidium_dark-186 #635A3C
+103  95  63	rubidium_dark-189 #675F3F
+107  99  67	rubidium_dark-192 #6B6343
+109 102  69	rubidium_dark-194 #6D6645
+113 106  72	rubidium_dark-197 #716A48
+115 109  74	rubidium_dark-199 #736D4A
+119 113  77	rubidium_dark-202 #77714D
+121 115  79	rubidium_dark-204 #79734F
+125 119  82	rubidium_dark-207 #7D7752
+128 123  84	rubidium_dark-210 #807B54
+131 126  86	rubidium_dark-212 #837E56
+135 130  88	rubidium_dark-215 #878258
+137 132  88	rubidium_dark-217 #898458
+141 136  90	rubidium_dark-220 #8D885A
+144 141  91	rubidium_dark-223 #908D5B
+147 144  91	rubidium_dark-225 #93905B
+151 148  94	rubidium_dark-228 #97945E
+154 151  96	rubidium_dark-230 #9A9760
+159 156 102	rubidium_dark-233 #9F9C66
+162 159 107	rubidium_dark-235 #A29F6B
+167 163 114	rubidium_dark-238 #A7A372
+171 166 122	rubidium_dark-241 #ABA67A
+173 169 126	rubidium_dark-243 #ADA97E
+177 172 134	rubidium_dark-246 #B1AC86
+180 174 139	rubidium_dark-248 #B4AE8B
+184 178 146	rubidium_dark-251 #B8B292
+187 180 150	rubidium_dark-253 #BBB496
+192 185 157	rubidium_dark-256 #C0B99D

@@ -1,0 +1,104 @@
+GIMP Palette
+Name: sulfur_dark 100 Swatches
+Columns: 1
+#
+187 153 255	sulfur_dark-1 #BB99FF
+192 151 249	sulfur_dark-4 #C097F9
+194 149 251	sulfur_dark-6 #C295FB
+188 146 255	sulfur_dark-9 #BC92FF
+183 144 255	sulfur_dark-11 #B790FF
+176 139 255	sulfur_dark-14 #B08BFF
+170 137 255	sulfur_dark-16 #AA89FF
+162 132 253	sulfur_dark-19 #A284FD
+154 128 249	sulfur_dark-22 #9A80F9
+149 125 246	sulfur_dark-24 #957DF6
+142 120 241	sulfur_dark-27 #8E78F1
+138 118 237	sulfur_dark-29 #8A76ED
+131 113 232	sulfur_dark-32 #8371E8
+128 111 227	sulfur_dark-34 #806FE3
+123 106 220	sulfur_dark-37 #7B6ADC
+119 102 213	sulfur_dark-40 #7766D5
+117 100 208	sulfur_dark-42 #7564D0
+113  96 200	sulfur_dark-45 #7160C8
+111  94 195	sulfur_dark-47 #6F5EC3
+109  90 186	sulfur_dark-50 #6D5ABA
+106  86 178	sulfur_dark-53 #6A56B2
+105  84 172	sulfur_dark-55 #6954AC
+102  81 163	sulfur_dark-58 #6651A3
+100  79 157	sulfur_dark-60 #644F9D
+ 97  76 148	sulfur_dark-63 #614C94
+ 95  74 142	sulfur_dark-65 #5F4A8E
+ 92  71 134	sulfur_dark-68 #5C4786
+ 88  68 125	sulfur_dark-71 #58447D
+ 86  67 120	sulfur_dark-73 #564378
+ 82  64 112	sulfur_dark-76 #524070
+ 79  62 107	sulfur_dark-78 #4F3E6B
+ 75  60  99	sulfur_dark-81 #4B3C63
+ 72  58  95	sulfur_dark-83 #483A5F
+ 68  56  88	sulfur_dark-86 #443858
+ 64  53  81	sulfur_dark-89 #403551
+ 62  52  77	sulfur_dark-91 #3E344D
+ 58  49  71	sulfur_dark-94 #3A3147
+ 55  48  67	sulfur_dark-96 #373043
+ 52  45  61	sulfur_dark-99 #342D3D
+ 49  43  58	sulfur_dark-101 #312B3A
+ 45  40  52	sulfur_dark-104 #2D2834
+ 41  37  47	sulfur_dark-107 #29252F
+ 38  35  43	sulfur_dark-109 #26232B
+ 34  31  38	sulfur_dark-112 #221F26
+ 31  29  34	sulfur_dark-114 #1F1D22
+ 26  25  28	sulfur_dark-117 #1A191C
+ 23  22  25	sulfur_dark-119 #171619
+ 17  16  18	sulfur_dark-122 #111012
+  8   7   9	sulfur_dark-125 #080709
+  1   1   2	sulfur_dark-127 #010102
+  5   5   5	sulfur_dark-130 #050505
+ 10   9   9	sulfur_dark-132 #0A0909
+ 16  15  15	sulfur_dark-135 #100F0F
+ 20  20  20	sulfur_dark-138 #141414
+ 23  23  22	sulfur_dark-140 #171716
+ 27  26  26	sulfur_dark-143 #1B1A1A
+ 29  29  28	sulfur_dark-145 #1D1D1C
+ 33  32  31	sulfur_dark-148 #21201F
+ 35  34  33	sulfur_dark-150 #232221
+ 39  38  36	sulfur_dark-153 #272624
+ 42  41  38	sulfur_dark-156 #2A2926
+ 45  43  40	sulfur_dark-158 #2D2B28
+ 48  46  42	sulfur_dark-161 #302E2A
+ 51  48  43	sulfur_dark-163 #33302B
+ 54  51  45	sulfur_dark-166 #36332D
+ 56  52  46	sulfur_dark-168 #38342E
+ 59  55  47	sulfur_dark-171 #3B372F
+ 62  57  47	sulfur_dark-174 #3E392F
+ 64  58  47	sulfur_dark-176 #403A2F
+ 67  60  47	sulfur_dark-179 #433C2F
+ 69  61  47	sulfur_dark-181 #453D2F
+ 71  61  45	sulfur_dark-184 #473D2D
+ 73  61  45	sulfur_dark-186 #493D2D
+ 75  62  43	sulfur_dark-189 #4B3E2B
+ 77  62  43	sulfur_dark-192 #4D3E2B
+ 79  62  42	sulfur_dark-194 #4F3E2A
+ 81  62  41	sulfur_dark-197 #513E29
+ 83  62  41	sulfur_dark-199 #533E29
+ 85  62  41	sulfur_dark-202 #553E29
+ 87  62  40	sulfur_dark-204 #573E28
+ 89  62  40	sulfur_dark-207 #593E28
+ 92  62  40	sulfur_dark-210 #5C3E28
+ 93  62  40	sulfur_dark-212 #5D3E28
+ 96  61  40	sulfur_dark-215 #603D28
+ 98  61  40	sulfur_dark-217 #623D28
+101  61  40	sulfur_dark-220 #653D28
+103  61  40	sulfur_dark-223 #673D28
+105  60  41	sulfur_dark-225 #693C29
+108  60  42	sulfur_dark-228 #6C3C2A
+110  59  42	sulfur_dark-230 #6E3B2A
+112  59  44	sulfur_dark-233 #703B2C
+114  59  45	sulfur_dark-235 #723B2D
+115  59  47	sulfur_dark-238 #733B2F
+116  60  50	sulfur_dark-241 #743C32
+115  61  53	sulfur_dark-243 #733D35
+114  62  56	sulfur_dark-246 #723E38
+113  64  58	sulfur_dark-248 #71403A
+111  66  59	sulfur_dark-251 #6F423B
+111  67  58	sulfur_dark-253 #6F433A
+111  68  57	sulfur_dark-256 #6F4439

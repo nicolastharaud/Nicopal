@@ -1,0 +1,104 @@
+GIMP Palette
+Name: manganese 100 Swatches
+Columns: 1
+#
+ 70  61  79	manganese-1 #463D4F
+ 73  62  80	manganese-4 #493E50
+ 74  62  79	manganese-6 #4A3E4F
+ 76  62  77	manganese-9 #4C3E4D
+ 77  62  76	manganese-11 #4D3E4C
+ 79  62  75	manganese-14 #4F3E4B
+ 80  62  74	manganese-16 #503E4A
+ 82  63  73	manganese-19 #523F49
+ 85  64  72	manganese-22 #554048
+ 86  64  72	manganese-24 #564048
+ 90  65  73	manganese-27 #5A4149
+ 92  66  73	manganese-29 #5C4249
+ 96  68  75	manganese-32 #60444B
+ 98  69  77	manganese-34 #62454D
+101  71  80	manganese-37 #654750
+104  73  84	manganese-40 #684954
+106  74  86	manganese-42 #6A4A56
+108  76  89	manganese-45 #6C4C59
+110  77  91	manganese-47 #6E4D5B
+113  79  95	manganese-50 #714F5F
+116  80  98	manganese-53 #745062
+118  81 101	manganese-55 #765165
+121  83 104	manganese-58 #795368
+123  84 107	manganese-60 #7B546B
+126  86 110	manganese-63 #7E566E
+128  87 112	manganese-65 #805770
+132  89 115	manganese-68 #845973
+136  90 118	manganese-71 #885A76
+138  92 119	manganese-73 #8A5C77
+142  93 122	manganese-76 #8E5D7A
+145  94 123	manganese-78 #915E7B
+149  95 125	manganese-81 #955F7D
+152  96 126	manganese-83 #98607E
+156  97 127	manganese-86 #9C617F
+160  99 129	manganese-89 #A06381
+162  99 129	manganese-91 #A26381
+166 100 129	manganese-94 #A66481
+169 100 129	manganese-96 #A96481
+173 100 128	manganese-99 #AD6480
+175 101 128	manganese-101 #AF6580
+178 101 127	manganese-104 #B2657F
+182 101 126	manganese-107 #B6657E
+184 101 125	manganese-109 #B8657D
+187 102 124	manganese-112 #BB667C
+189 102 123	manganese-114 #BD667B
+192 102 121	manganese-117 #C06679
+194 102 120	manganese-119 #C26678
+197 103 119	manganese-122 #C56777
+200 104 118	manganese-125 #C86876
+202 104 117	manganese-127 #CA6875
+205 105 116	manganese-130 #CD6974
+206 106 115	manganese-132 #CE6A73
+209 107 114	manganese-135 #D16B72
+211 108 112	manganese-138 #D36C70
+213 109 112	manganese-140 #D56D70
+215 110 111	manganese-143 #D76E6F
+216 112 110	manganese-145 #D8706E
+218 113 109	manganese-148 #DA716D
+220 115 109	manganese-150 #DC736D
+222 117 109	manganese-153 #DE756D
+223 120 109	manganese-156 #DF786D
+225 122 109	manganese-158 #E17A6D
+226 125 110	manganese-161 #E27D6E
+227 127 111	manganese-163 #E37F6F
+229 130 112	manganese-166 #E58270
+230 132 113	manganese-168 #E68471
+231 136 115	manganese-171 #E78873
+232 139 118	manganese-174 #E88B76
+233 142 119	manganese-176 #E98E77
+234 145 121	manganese-179 #EA9179
+234 148 123	manganese-181 #EA947B
+235 151 126	manganese-184 #EB977E
+236 154 127	manganese-186 #EC9A7F
+236 157 130	manganese-189 #EC9D82
+237 161 132	manganese-192 #EDA184
+238 163 134	manganese-194 #EEA386
+238 167 137	manganese-197 #EEA789
+239 169 138	manganese-199 #EFA98A
+239 172 141	manganese-202 #EFAC8D
+240 174 143	manganese-204 #F0AE8F
+241 178 145	manganese-207 #F1B291
+241 181 147	manganese-210 #F1B593
+242 183 149	manganese-212 #F2B795
+243 186 152	manganese-215 #F3BA98
+243 189 153	manganese-217 #F3BD99
+244 192 155	manganese-220 #F4C09B
+245 195 158	manganese-223 #F5C39E
+246 197 159	manganese-225 #F6C59F
+247 200 162	manganese-228 #F7C8A2
+248 203 163	manganese-230 #F8CBA3
+249 206 166	manganese-233 #F9CEA6
+249 208 167	manganese-235 #F9D0A7
+251 211 170	manganese-238 #FBD3AA
+252 215 173	manganese-241 #FCD7AD
+253 217 175	manganese-243 #FDD9AF
+254 220 178	manganese-246 #FEDCB2
+255 223 180	manganese-248 #FFDFB4
+255 225 182	manganese-251 #FFE1B6
+255 227 184	manganese-253 #FFE3B8
+255 228 188	manganese-256 #FFE4BC

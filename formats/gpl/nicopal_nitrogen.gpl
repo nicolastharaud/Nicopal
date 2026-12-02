@@ -1,0 +1,104 @@
+GIMP Palette
+Name: nitrogen 100 Swatches
+Columns: 1
+#
+ 70 115  92	nitrogen-1 #46735C
+ 71 116  91	nitrogen-4 #47745B
+ 72 116  89	nitrogen-6 #487459
+ 73 117  88	nitrogen-9 #497558
+ 73 118  86	nitrogen-11 #497656
+ 75 119  85	nitrogen-14 #4B7755
+ 75 120  83	nitrogen-16 #4B7853
+ 76 121  82	nitrogen-19 #4C7952
+ 77 122  80	nitrogen-22 #4D7A50
+ 78 123  79	nitrogen-24 #4E7B4F
+ 78 125  77	nitrogen-27 #4E7D4D
+ 79 126  76	nitrogen-29 #4F7E4C
+ 79 127  74	nitrogen-32 #4F7F4A
+ 80 128  73	nitrogen-34 #508049
+ 80 130  71	nitrogen-37 #508247
+ 80 132  70	nitrogen-40 #508446
+ 81 133  69	nitrogen-42 #518545
+ 81 135  67	nitrogen-45 #518743
+ 80 137  66	nitrogen-47 #508942
+ 80 139  64	nitrogen-50 #508B40
+ 79 141  62	nitrogen-53 #4F8D3E
+ 79 142  61	nitrogen-55 #4F8E3D
+ 78 145  59	nitrogen-58 #4E913B
+ 77 146  58	nitrogen-60 #4D923A
+ 75 148  56	nitrogen-63 #4B9438
+ 74 150  54	nitrogen-65 #4A9636
+ 71 152  52	nitrogen-68 #479834
+ 67 155  49	nitrogen-71 #439B31
+ 64 156  48	nitrogen-73 #409C30
+ 60 159  45	nitrogen-76 #3C9F2D
+ 56 160  43	nitrogen-78 #38A02B
+ 50 163  40	nitrogen-81 #32A328
+ 45 165  37	nitrogen-83 #2DA525
+ 37 167  35	nitrogen-86 #25A723
+ 27 170  35	nitrogen-89 #1BAA23
+ 21 172  37	nitrogen-91 #15AC25
+ 18 175  43	nitrogen-94 #12AF2B
+ 19 177  48	nitrogen-96 #13B130
+ 23 179  56	nitrogen-99 #17B338
+ 25 180  61	nitrogen-101 #19B43D
+ 30 182  68	nitrogen-104 #1EB644
+ 35 184  75	nitrogen-107 #23B84B
+ 38 185  80	nitrogen-109 #26B950
+ 43 186  87	nitrogen-112 #2BBA57
+ 46 187  91	nitrogen-114 #2EBB5B
+ 51 188  97	nitrogen-117 #33BC61
+ 54 188 101	nitrogen-119 #36BC65
+ 59 189 107	nitrogen-122 #3BBD6B
+ 63 189 113	nitrogen-125 #3FBD71
+ 66 190 116	nitrogen-127 #42BE74
+ 70 190 121	nitrogen-130 #46BE79
+ 72 191 125	nitrogen-132 #48BF7D
+ 75 191 129	nitrogen-135 #4BBF81
+ 79 192 134	nitrogen-138 #4FC086
+ 80 192 137	nitrogen-140 #50C089
+ 83 193 141	nitrogen-143 #53C18D
+ 85 193 144	nitrogen-145 #55C190
+ 87 194 148	nitrogen-148 #57C294
+ 88 194 151	nitrogen-150 #58C297
+ 90 195 155	nitrogen-153 #5AC39B
+ 92 195 159	nitrogen-156 #5CC39F
+ 93 196 161	nitrogen-158 #5DC4A1
+ 94 196 165	nitrogen-161 #5EC4A5
+ 95 197 167	nitrogen-163 #5FC5A7
+ 96 197 171	nitrogen-166 #60C5AB
+ 96 198 173	nitrogen-168 #60C6AD
+ 97 198 176	nitrogen-171 #61C6B0
+ 97 199 180	nitrogen-174 #61C7B4
+ 97 199 182	nitrogen-176 #61C7B6
+ 97 200 185	nitrogen-179 #61C8B9
+ 97 200 187	nitrogen-181 #61C8BB
+ 97 201 190	nitrogen-184 #61C9BE
+ 97 202 192	nitrogen-186 #61CAC0
+ 96 202 195	nitrogen-189 #60CAC3
+ 96 203 198	nitrogen-192 #60CBC6
+ 95 203 201	nitrogen-194 #5FCBC9
+ 94 204 204	nitrogen-197 #5ECCCC
+ 93 205 206	nitrogen-199 #5DCDCE
+ 92 205 209	nitrogen-202 #5CCDD1
+ 91 206 212	nitrogen-204 #5BCED4
+ 89 207 215	nitrogen-207 #59CFD7
+ 88 208 219	nitrogen-210 #58D0DB
+ 87 209 222	nitrogen-212 #57D1DE
+ 85 211 226	nitrogen-215 #55D3E2
+ 84 212 229	nitrogen-217 #54D4E5
+ 83 214 233	nitrogen-220 #53D6E9
+ 83 217 238	nitrogen-223 #53D9EE
+ 83 218 242	nitrogen-225 #53DAF2
+ 84 222 247	nitrogen-228 #54DEF7
+ 86 224 250	nitrogen-230 #56E0FA
+ 91 228 254	nitrogen-233 #5BE4FE
+ 96 230 255	nitrogen-235 #60E6FF
+103 232 255	nitrogen-238 #67E8FF
+111 235 255	nitrogen-241 #6FEBFF
+116 236 255	nitrogen-243 #74ECFF
+124 239 255	nitrogen-246 #7CEFFF
+129 240 255	nitrogen-248 #81F0FF
+136 242 254	nitrogen-251 #88F2FE
+141 244 255	nitrogen-253 #8DF4FF
+148 246 255	nitrogen-256 #94F6FF

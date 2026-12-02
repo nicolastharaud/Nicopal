@@ -1,0 +1,104 @@
+GIMP Palette
+Name: vanadium_dark 100 Swatches
+Columns: 1
+#
+ 58 145 116	vanadium_dark-1 #3A9174
+ 55 141 116	vanadium_dark-4 #378D74
+ 52 139 116	vanadium_dark-6 #348B74
+ 49 136 116	vanadium_dark-9 #318874
+ 47 134 116	vanadium_dark-11 #2F8674
+ 43 131 115	vanadium_dark-14 #2B8373
+ 41 129 115	vanadium_dark-16 #298173
+ 38 125 115	vanadium_dark-19 #267D73
+ 34 122 114	vanadium_dark-22 #227A72
+ 32 120 114	vanadium_dark-24 #207872
+ 29 117 113	vanadium_dark-27 #1D7571
+ 26 115 112	vanadium_dark-29 #1A7370
+ 23 112 112	vanadium_dark-32 #177070
+ 21 109 111	vanadium_dark-34 #156D6F
+ 17 106 110	vanadium_dark-37 #116A6E
+ 14 103 109	vanadium_dark-40 #0E676D
+ 12 101 109	vanadium_dark-42 #0C656D
+  8  98 108	vanadium_dark-45 #08626C
+  6  96 107	vanadium_dark-47 #06606B
+  4  93 106	vanadium_dark-50 #045D6A
+  1  89 105	vanadium_dark-53 #015969
+  0  87 104	vanadium_dark-55 #005768
+  0  84 103	vanadium_dark-58 #005467
+  0  82 103	vanadium_dark-60 #005267
+  0  79 102	vanadium_dark-63 #004F66
+  0  77 101	vanadium_dark-65 #004D65
+  0  74 100	vanadium_dark-68 #004A64
+  0  71  99	vanadium_dark-71 #004763
+  0  69  98	vanadium_dark-73 #004562
+  0  66  97	vanadium_dark-76 #004261
+  0  64  95	vanadium_dark-78 #00405F
+  0  59  91	vanadium_dark-81 #003B5B
+  1  57  88	vanadium_dark-83 #013958
+  4  52  81	vanadium_dark-86 #043451
+  7  48  75	vanadium_dark-89 #07304B
+  9  46  70	vanadium_dark-91 #092E46
+ 12  43  64	vanadium_dark-94 #0C2B40
+ 14  40  59	vanadium_dark-96 #0E283B
+ 16  38  54	vanadium_dark-99 #102636
+ 18  36  50	vanadium_dark-101 #122432
+ 19  33  45	vanadium_dark-104 #13212D
+ 20  31  40	vanadium_dark-107 #141F28
+ 21  29  37	vanadium_dark-109 #151D25
+ 21  27  33	vanadium_dark-112 #151B21
+ 21  25  30	vanadium_dark-114 #15191E
+ 21  23  26	vanadium_dark-117 #15171A
+ 21  21  24	vanadium_dark-119 #151518
+ 20  19  20	vanadium_dark-122 #141314
+ 20  17  16	vanadium_dark-125 #141110
+ 21  16  13	vanadium_dark-127 #15100D
+ 22  16  10	vanadium_dark-130 #16100A
+ 24  17   9	vanadium_dark-132 #181109
+ 28  19  10	vanadium_dark-135 #1C130A
+ 31  22  11	vanadium_dark-138 #1F160B
+ 34  24  13	vanadium_dark-140 #22180D
+ 38  26  14	vanadium_dark-143 #261A0E
+ 40  28  15	vanadium_dark-145 #281C0F
+ 45  30  17	vanadium_dark-148 #2D1E11
+ 48  32  17	vanadium_dark-150 #302011
+ 52  34  18	vanadium_dark-153 #342212
+ 56  36  18	vanadium_dark-156 #382412
+ 59  38  18	vanadium_dark-158 #3B2612
+ 64  40  18	vanadium_dark-161 #402812
+ 67  41  18	vanadium_dark-163 #432912
+ 71  44  17	vanadium_dark-166 #472C11
+ 75  45  17	vanadium_dark-168 #4B2D11
+ 80  48  17	vanadium_dark-171 #503011
+ 85  50  16	vanadium_dark-174 #553210
+ 88  52  16	vanadium_dark-176 #583410
+ 94  54  16	vanadium_dark-179 #5E3610
+ 97  56  16	vanadium_dark-181 #613810
+103  59  16	vanadium_dark-184 #673B10
+107  60  17	vanadium_dark-186 #6B3C11
+113  63  19	vanadium_dark-189 #713F13
+119  65  21	vanadium_dark-192 #774115
+122  67  23	vanadium_dark-194 #7A4317
+128  69  26	vanadium_dark-197 #80451A
+131  70  28	vanadium_dark-199 #83461C
+137  72  31	vanadium_dark-202 #89481F
+140  74  33	vanadium_dark-204 #8C4A21
+145  75  37	vanadium_dark-207 #914B25
+150  77  40	vanadium_dark-210 #964D28
+154  78  43	vanadium_dark-212 #9A4E2B
+159  80  46	vanadium_dark-215 #9F502E
+162  81  49	vanadium_dark-217 #A25131
+167  83  52	vanadium_dark-220 #A75334
+172  85  56	vanadium_dark-223 #AC5538
+175  86  58	vanadium_dark-225 #AF563A
+180  88  61	vanadium_dark-228 #B4583D
+184  89  64	vanadium_dark-230 #B85940
+189  91  67	vanadium_dark-233 #BD5B43
+192  92  69	vanadium_dark-235 #C05C45
+198  94  73	vanadium_dark-238 #C65E49
+204  96  76	vanadium_dark-241 #CC604C
+207  97  78	vanadium_dark-243 #CF614E
+213 100  81	vanadium_dark-246 #D56451
+218 101  82	vanadium_dark-248 #DA6552
+224 104  84	vanadium_dark-251 #E06854
+228 106  86	vanadium_dark-253 #E46A56
+235 107  87	vanadium_dark-256 #EB6B57

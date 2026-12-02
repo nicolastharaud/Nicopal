@@ -1,0 +1,104 @@
+GIMP Palette
+Name: nickel_light 100 Swatches
+Columns: 1
+#
+ 28  20   0	nickel_light-1 #1C1400
+ 34  26   6	nickel_light-4 #221A06
+ 38  30  10	nickel_light-6 #261E0A
+ 43  35  15	nickel_light-9 #2B230F
+ 47  37  15	nickel_light-11 #2F250F
+ 53  41  14	nickel_light-14 #35290E
+ 57  43  14	nickel_light-16 #392B0E
+ 64  46  14	nickel_light-19 #402E0E
+ 70  49  14	nickel_light-22 #46310E
+ 75  51  14	nickel_light-24 #4B330E
+ 83  54  14	nickel_light-27 #53360E
+ 88  56  14	nickel_light-29 #58380E
+ 96  59  13	nickel_light-32 #603B0D
+101  62  15	nickel_light-34 #653E0F
+109  65  20	nickel_light-37 #6D4114
+116  69  26	nickel_light-40 #74451A
+121  71  30	nickel_light-42 #79471E
+129  75  35	nickel_light-45 #814B23
+134  78  39	nickel_light-47 #864E27
+141  83  45	nickel_light-50 #8D532D
+148  87  51	nickel_light-53 #945733
+153  90  55	nickel_light-55 #995A37
+160  95  60	nickel_light-58 #A05F3C
+164  98  63	nickel_light-60 #A4623F
+171 103  69	nickel_light-63 #AB6745
+175 106  73	nickel_light-65 #AF6A49
+181 112  78	nickel_light-68 #B5704E
+186 118  84	nickel_light-71 #BA7654
+190 122  89	nickel_light-73 #BE7A59
+195 129  95	nickel_light-76 #C3815F
+198 133  99	nickel_light-78 #C68563
+202 140 106	nickel_light-81 #CA8C6A
+205 145 110	nickel_light-83 #CD916E
+209 152 118	nickel_light-86 #D19876
+212 159 128	nickel_light-89 #D49F80
+215 164 134	nickel_light-91 #D7A486
+218 172 143	nickel_light-94 #DAAC8F
+221 177 149	nickel_light-96 #DDB195
+225 184 158	nickel_light-99 #E1B89E
+227 190 165	nickel_light-101 #E3BEA5
+232 198 174	nickel_light-104 #E8C6AE
+236 206 184	nickel_light-107 #ECCEB8
+239 211 191	nickel_light-109 #EFD3BF
+244 219 201	nickel_light-112 #F4DBC9
+247 225 207	nickel_light-114 #F7E1CF
+251 232 217	nickel_light-117 #FBE8D9
+252 237 223	nickel_light-119 #FCEDDF
+254 243 231	nickel_light-122 #FEF3E7
+254 246 238	nickel_light-125 #FEF6EE
+253 248 242	nickel_light-127 #FDF8F2
+248 248 244	nickel_light-130 #F8F8F4
+243 245 242	nickel_light-132 #F3F5F2
+234 241 239	nickel_light-135 #EAF1EF
+225 235 235	nickel_light-138 #E1EBEB
+218 232 232	nickel_light-140 #DAE8E8
+208 225 228	nickel_light-143 #D0E1E4
+201 221 226	nickel_light-145 #C9DDE2
+191 215 222	nickel_light-148 #BFD7DE
+184 211 221	nickel_light-150 #B8D3DD
+175 205 218	nickel_light-153 #AFCDDA
+165 199 216	nickel_light-156 #A5C7D8
+159 195 215	nickel_light-158 #9FC3D7
+150 190 214	nickel_light-161 #96BED6
+143 185 212	nickel_light-163 #8FB9D4
+133 179 210	nickel_light-166 #85B3D2
+126 175 208	nickel_light-168 #7EAFD0
+116 169 206	nickel_light-171 #74A9CE
+105 162 203	nickel_light-174 #69A2CB
+ 98 158 201	nickel_light-176 #629EC9
+ 86 152 199	nickel_light-179 #5698C7
+ 78 148 197	nickel_light-181 #4E94C5
+ 66 142 194	nickel_light-184 #428EC2
+ 58 139 192	nickel_light-186 #3A8BC0
+ 44 133 189	nickel_light-189 #2C85BD
+ 31 127 184	nickel_light-192 #1F7FB8
+ 22 124 180	nickel_light-194 #167CB4
+  7 118 174	nickel_light-197 #0776AE
+  1 114 169	nickel_light-199 #0172A9
+  0 108 161	nickel_light-202 #006CA1
+  0 104 154	nickel_light-204 #00689A
+  0  99 145	nickel_light-207 #006391
+  0  93 135	nickel_light-210 #005D87
+  0  89 128	nickel_light-212 #005980
+  1  83 118	nickel_light-215 #015376
+  2  80 111	nickel_light-217 #02506F
+  2  74 102	nickel_light-220 #024A66
+  1  70  93	nickel_light-223 #01465D
+  1  66  87	nickel_light-225 #014257
+  0  62  79	nickel_light-228 #003E4F
+  0  59  73	nickel_light-230 #003B49
+  0  54  65	nickel_light-233 #003641
+  0  51  60	nickel_light-235 #00333C
+  0  47  52	nickel_light-238 #002F34
+  0  43  45	nickel_light-241 #002B2D
+  0  41  41	nickel_light-243 #002929
+  1  37  34	nickel_light-246 #012522
+  1  34  29	nickel_light-248 #01221D
+  1  31  23	nickel_light-251 #011F17
+  0  29  18	nickel_light-253 #001D12
+  0  27   9	nickel_light-256 #001B09

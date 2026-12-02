@@ -1,0 +1,104 @@
+GIMP Palette
+Name: nickel_dark 100 Swatches
+Columns: 1
+#
+255 242 144	nickel_dark-1 #FFF290
+255 236 143	nickel_dark-4 #FFEC8F
+253 231 141	nickel_dark-6 #FDE78D
+250 223 136	nickel_dark-9 #FADF88
+247 218 133	nickel_dark-11 #F7DA85
+242 210 127	nickel_dark-14 #F2D27F
+239 204 123	nickel_dark-16 #EFCC7B
+234 196 116	nickel_dark-19 #EAC474
+228 188 110	nickel_dark-22 #E4BC6E
+224 183 105	nickel_dark-24 #E0B769
+219 175  99	nickel_dark-27 #DBAF63
+215 170  95	nickel_dark-29 #D7AA5F
+210 163  89	nickel_dark-32 #D2A359
+207 158  86	nickel_dark-34 #CF9E56
+202 152  81	nickel_dark-37 #CA9851
+197 145  76	nickel_dark-40 #C5914C
+194 141  73	nickel_dark-42 #C28D49
+189 134  68	nickel_dark-45 #BD8644
+186 130  65	nickel_dark-47 #BA8241
+181 124  60	nickel_dark-50 #B57C3C
+175 118  56	nickel_dark-53 #AF7638
+172 114  53	nickel_dark-55 #AC7235
+167 109  49	nickel_dark-58 #A76D31
+164 105  47	nickel_dark-60 #A4692F
+160 100  45	nickel_dark-63 #A0642D
+157  97  44	nickel_dark-65 #9D612C
+153  92  42	nickel_dark-68 #995C2A
+148  87  41	nickel_dark-71 #945729
+144  83  39	nickel_dark-73 #905327
+137  78  37	nickel_dark-76 #894E25
+133  75  36	nickel_dark-78 #854B24
+125  70  34	nickel_dark-81 #7D4622
+119  67  33	nickel_dark-83 #774321
+111  63  31	nickel_dark-86 #6F3F1F
+103  60  29	nickel_dark-89 #673C1D
+ 97  57  29	nickel_dark-91 #61391D
+ 89  53  27	nickel_dark-94 #59351B
+ 84  51  26	nickel_dark-96 #54331A
+ 76  47  25	nickel_dark-99 #4C2F19
+ 71  45  24	nickel_dark-101 #472D18
+ 63  41  22	nickel_dark-104 #3F2916
+ 56  37  20	nickel_dark-107 #382514
+ 51  34  18	nickel_dark-109 #332212
+ 44  30  16	nickel_dark-112 #2C1E10
+ 40  27  14	nickel_dark-114 #281B0E
+ 34  24  11	nickel_dark-117 #22180B
+ 31  21   9	nickel_dark-119 #1F1509
+ 25  18   7	nickel_dark-122 #191207
+ 20  15   6	nickel_dark-125 #140F06
+ 17  14   7	nickel_dark-127 #110E07
+ 15  16  12	nickel_dark-130 #0F100C
+ 16  19  17	nickel_dark-132 #101311
+ 19  24  23	nickel_dark-135 #131817
+ 21  29  29	nickel_dark-138 #151D1D
+ 21  32  33	nickel_dark-140 #152021
+ 22  37  39	nickel_dark-143 #162527
+ 22  40  44	nickel_dark-145 #16282C
+ 21  45  51	nickel_dark-148 #152D33
+ 21  48  57	nickel_dark-150 #153039
+ 21  53  65	nickel_dark-153 #153541
+ 21  58  73	nickel_dark-156 #153A49
+ 20  61  79	nickel_dark-158 #143D4F
+ 20  67  88	nickel_dark-161 #144358
+ 19  71  94	nickel_dark-163 #13475E
+ 17  76 104	nickel_dark-166 #114C68
+ 16  80 110	nickel_dark-168 #10506E
+ 14  86 120	nickel_dark-171 #0E5678
+ 11  92 129	nickel_dark-174 #0B5C81
+ 10  96 136	nickel_dark-176 #0A6088
+  9 101 146	nickel_dark-179 #096592
+  9 105 152	nickel_dark-181 #096998
+  9 111 161	nickel_dark-184 #096FA1
+ 11 114 167	nickel_dark-186 #0B72A7
+ 14 120 175	nickel_dark-189 #0E78AF
+ 19 126 182	nickel_dark-192 #137EB6
+ 22 129 187	nickel_dark-194 #1681BB
+ 28 135 193	nickel_dark-197 #1C87C1
+ 32 139 196	nickel_dark-199 #208BC4
+ 39 145 201	nickel_dark-202 #2791C9
+ 44 149 204	nickel_dark-204 #2C95CC
+ 51 156 208	nickel_dark-207 #339CD0
+ 59 162 211	nickel_dark-210 #3BA2D3
+ 65 166 213	nickel_dark-212 #41A6D5
+ 75 173 216	nickel_dark-215 #4BADD8
+ 82 177 217	nickel_dark-217 #52B1D9
+ 92 183 219	nickel_dark-220 #5CB7DB
+102 189 220	nickel_dark-223 #66BDDC
+108 193 221	nickel_dark-225 #6CC1DD
+118 199 222	nickel_dark-228 #76C7DE
+124 203 223	nickel_dark-230 #7CCBDF
+133 209 224	nickel_dark-233 #85D1E0
+139 213 225	nickel_dark-235 #8BD5E1
+147 218 226	nickel_dark-238 #93DAE2
+155 224 227	nickel_dark-241 #9BE0E3
+160 227 228	nickel_dark-243 #A0E3E4
+168 233 229	nickel_dark-246 #A8E9E5
+173 237 229	nickel_dark-248 #ADEDE5
+181 242 230	nickel_dark-251 #B5F2E6
+186 246 231	nickel_dark-253 #BAF6E7
+194 253 233	nickel_dark-256 #C2FDE9

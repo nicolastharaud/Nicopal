@@ -1,0 +1,104 @@
+GIMP Palette
+Name: arsenic 100 Swatches
+Columns: 1
+#
+ 30  20   0	arsenic-1 #1E1400
+ 33  22   2	arsenic-4 #211602
+ 34  24   2	arsenic-6 #221802
+ 37  26   2	arsenic-9 #251A02
+ 39  28   2	arsenic-11 #271C02
+ 41  30   2	arsenic-14 #291E02
+ 43  32   3	arsenic-16 #2B2003
+ 46  35   3	arsenic-19 #2E2303
+ 49  37   3	arsenic-22 #312503
+ 51  39   3	arsenic-24 #332703
+ 55  43   4	arsenic-27 #372B04
+ 57  45   4	arsenic-29 #392D04
+ 61  48   5	arsenic-32 #3D3005
+ 64  51   6	arsenic-34 #403306
+ 68  54   9	arsenic-37 #443609
+ 73  57  12	arsenic-40 #49390C
+ 76  59  14	arsenic-42 #4C3B0E
+ 81  62  19	arsenic-45 #513E13
+ 83  63  21	arsenic-47 #533F15
+ 87  65  26	arsenic-50 #57411A
+ 90  66  29	arsenic-53 #5A421D
+ 92  67  32	arsenic-55 #5C4320
+ 95  68  35	arsenic-58 #5F4423
+ 96  69  38	arsenic-60 #604526
+ 99  70  41	arsenic-63 #634629
+100  70  43	arsenic-65 #64462B
+102  71  46	arsenic-68 #66472E
+104  72  49	arsenic-71 #684831
+106  72  51	arsenic-73 #6A4833
+108  73  54	arsenic-76 #6C4936
+109  73  56	arsenic-78 #6D4938
+111  74  59	arsenic-81 #6F4A3B
+112  74  61	arsenic-83 #704A3D
+114  75  64	arsenic-86 #724B40
+116  75  67	arsenic-89 #744B43
+117  75  69	arsenic-91 #754B45
+119  76  72	arsenic-94 #774C48
+120  76  74	arsenic-96 #784C4A
+122  77  77	arsenic-99 #7A4D4D
+124  77  79	arsenic-101 #7C4D4F
+126  78  83	arsenic-104 #7E4E53
+128  78  86	arsenic-107 #804E56
+129  79  89	arsenic-109 #814F59
+132  79  92	arsenic-112 #844F5C
+133  80  95	arsenic-114 #85505F
+136  80  99	arsenic-117 #885063
+137  81 102	arsenic-119 #895166
+140  82 106	arsenic-122 #8C526A
+143  82 111	arsenic-125 #8F526F
+145  83 114	arsenic-127 #915372
+148  84 119	arsenic-130 #945477
+150  84 122	arsenic-132 #96547A
+153  85 127	arsenic-135 #99557F
+157  86 132	arsenic-138 #9D5684
+159  86 136	arsenic-140 #9F5688
+163  87 141	arsenic-143 #A3578D
+165  88 145	arsenic-145 #A55891
+169  89 150	arsenic-148 #A95996
+171  90 154	arsenic-150 #AB5A9A
+175  91 160	arsenic-153 #AF5BA0
+179  92 166	arsenic-156 #B35CA6
+182  93 170	arsenic-158 #B65DAA
+186  94 176	arsenic-161 #BA5EB0
+188  94 180	arsenic-163 #BC5EB4
+193  96 187	arsenic-166 #C160BB
+195  97 191	arsenic-168 #C361BF
+199  99 198	arsenic-171 #C763C6
+204 102 204	arsenic-174 #CC66CC
+206 104 208	arsenic-176 #CE68D0
+209 108 212	arsenic-179 #D16CD4
+211 112 215	arsenic-181 #D370D7
+214 117 218	arsenic-184 #D675DA
+216 120 219	arsenic-186 #D878DB
+218 126 222	arsenic-189 #DA7EDE
+220 131 224	arsenic-192 #DC83E0
+221 135 225	arsenic-194 #DD87E1
+223 141 227	arsenic-197 #DF8DE3
+225 144 228	arsenic-199 #E190E4
+226 150 229	arsenic-202 #E296E5
+228 153 230	arsenic-204 #E499E6
+229 159 232	arsenic-207 #E59FE8
+231 164 233	arsenic-210 #E7A4E9
+232 168 234	arsenic-212 #E8A8EA
+234 173 236	arsenic-215 #EAADEC
+235 176 237	arsenic-217 #EBB0ED
+237 181 238	arsenic-220 #EDB5EE
+238 186 239	arsenic-223 #EEBAEF
+239 190 240	arsenic-225 #EFBEF0
+241 195 242	arsenic-228 #F1C3F2
+242 198 243	arsenic-230 #F2C6F3
+243 203 244	arsenic-233 #F3CBF4
+244 206 245	arsenic-235 #F4CEF5
+246 210 247	arsenic-238 #F6D2F7
+248 215 248	arsenic-241 #F8D7F8
+249 218 249	arsenic-243 #F9DAF9
+250 222 251	arsenic-246 #FADEFB
+252 225 252	arsenic-248 #FCE1FC
+253 229 254	arsenic-251 #FDE5FE
+255 232 255	arsenic-253 #FFE8FF
+255 235 255	arsenic-256 #FFEBFF

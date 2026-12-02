@@ -1,0 +1,104 @@
+GIMP Palette
+Name: rubidium_light 100 Swatches
+Columns: 1
+#
+ 53  51  50	rubidium_light-1 #353332
+ 56  55  55	rubidium_light-4 #383737
+ 57  57  59	rubidium_light-6 #39393B
+ 60  60  64	rubidium_light-9 #3C3C40
+ 62  63  68	rubidium_light-11 #3E3F44
+ 64  66  73	rubidium_light-14 #404249
+ 66  68  77	rubidium_light-16 #42444D
+ 68  72  84	rubidium_light-19 #444854
+ 71  76  90	rubidium_light-22 #474C5A
+ 73  78  94	rubidium_light-24 #494E5E
+ 75  82 100	rubidium_light-27 #4B5264
+ 77  84 105	rubidium_light-29 #4D5469
+ 80  88 111	rubidium_light-32 #50586F
+ 82  91 115	rubidium_light-34 #525B73
+ 86  94 122	rubidium_light-37 #565E7A
+ 89  98 129	rubidium_light-40 #596281
+ 91 100 133	rubidium_light-42 #5B6485
+ 94 104 140	rubidium_light-45 #5E688C
+ 96 106 145	rubidium_light-47 #606A91
+ 99 110 152	rubidium_light-50 #636E98
+102 114 159	rubidium_light-53 #66729F
+105 116 162	rubidium_light-55 #6974A2
+109 120 167	rubidium_light-58 #6D78A7
+112 123 170	rubidium_light-60 #707BAA
+117 128 173	rubidium_light-63 #7580AD
+120 131 175	rubidium_light-65 #7883AF
+125 136 178	rubidium_light-68 #7D88B2
+130 140 181	rubidium_light-71 #828CB5
+133 144 183	rubidium_light-73 #8590B7
+139 149 186	rubidium_light-76 #8B95BA
+142 152 188	rubidium_light-78 #8E98BC
+147 158 192	rubidium_light-81 #939EC0
+151 161 194	rubidium_light-83 #97A1C2
+157 167 198	rubidium_light-86 #9DA7C6
+163 172 202	rubidium_light-89 #A3ACCA
+167 176 204	rubidium_light-91 #A7B0CC
+173 182 208	rubidium_light-94 #ADB6D0
+177 186 211	rubidium_light-96 #B1BAD3
+184 192 215	rubidium_light-99 #B8C0D7
+188 196 217	rubidium_light-101 #BCC4D9
+195 201 221	rubidium_light-104 #C3C9DD
+202 207 224	rubidium_light-107 #CACFE0
+206 211 227	rubidium_light-109 #CED3E3
+213 217 230	rubidium_light-112 #D5D9E6
+218 221 233	rubidium_light-114 #DADDE9
+224 227 236	rubidium_light-117 #E0E3EC
+228 231 238	rubidium_light-119 #E4E7EE
+235 236 241	rubidium_light-122 #EBECF1
+241 242 244	rubidium_light-125 #F1F2F4
+246 246 247	rubidium_light-127 #F6F6F7
+247 246 245	rubidium_light-130 #F7F6F5
+243 242 240	rubidium_light-132 #F3F2F0
+239 237 232	rubidium_light-135 #EFEDE8
+235 232 224	rubidium_light-138 #EBE8E0
+232 228 219	rubidium_light-140 #E8E4DB
+228 223 212	rubidium_light-143 #E4DFD4
+226 219 206	rubidium_light-145 #E2DBCE
+221 214 199	rubidium_light-148 #DDD6C7
+218 210 193	rubidium_light-150 #DAD2C1
+214 205 186	rubidium_light-153 #D6CDBA
+210 199 178	rubidium_light-156 #D2C7B2
+207 195 173	rubidium_light-158 #CFC3AD
+203 190 166	rubidium_light-161 #CBBEA6
+199 186 161	rubidium_light-163 #C7BAA1
+195 181 154	rubidium_light-166 #C3B59A
+191 177 150	rubidium_light-168 #BFB196
+186 172 143	rubidium_light-171 #BAAC8F
+181 167 137	rubidium_light-174 #B5A789
+177 163 133	rubidium_light-176 #B1A385
+172 159 127	rubidium_light-179 #AC9F7F
+168 156 124	rubidium_light-181 #A89C7C
+163 151 119	rubidium_light-184 #A39777
+159 148 115	rubidium_light-186 #9F9473
+154 144 111	rubidium_light-189 #9A906F
+149 140 106	rubidium_light-192 #958C6A
+146 137 103	rubidium_light-194 #928967
+141 133  98	rubidium_light-197 #8D8562
+138 131  95	rubidium_light-199 #8A835F
+133 127  91	rubidium_light-202 #857F5B
+130 124  88	rubidium_light-204 #827C58
+126 121  83	rubidium_light-207 #7E7953
+122 117  78	rubidium_light-210 #7A754E
+119 115  75	rubidium_light-212 #77734B
+115 111  70	rubidium_light-215 #736F46
+113 109  66	rubidium_light-217 #716D42
+109 105  60	rubidium_light-220 #6D693C
+104 102  54	rubidium_light-223 #686636
+101  99  50	rubidium_light-225 #656332
+ 97  95  44	rubidium_light-228 #615F2C
+ 94  93  41	rubidium_light-230 #5E5D29
+ 89  88  38	rubidium_light-233 #595826
+ 87  85  37	rubidium_light-235 #575525
+ 83  82  37	rubidium_light-238 #535225
+ 80  78  38	rubidium_light-241 #504E26
+ 78  75  38	rubidium_light-243 #4E4B26
+ 75  72  39	rubidium_light-246 #4B4827
+ 73  70  39	rubidium_light-248 #494627
+ 70  66  39	rubidium_light-251 #464227
+ 68  64  39	rubidium_light-253 #444027
+ 64  60  36	rubidium_light-256 #403C24

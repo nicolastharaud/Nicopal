@@ -1,0 +1,104 @@
+GIMP Palette
+Name: krypton 100 Swatches
+Columns: 1
+#
+ 35   7  10	krypton-1 #23070A
+ 35   9  15	krypton-4 #23090F
+ 36  11  19	krypton-6 #240B13
+ 37  13  23	krypton-9 #250D17
+ 38  15  26	krypton-11 #260F1A
+ 40  17  30	krypton-14 #28111E
+ 41  18  32	krypton-16 #291220
+ 42  20  37	krypton-19 #2A1425
+ 44  22  41	krypton-22 #2C1629
+ 45  24  44	krypton-24 #2D182C
+ 46  27  49	krypton-27 #2E1B31
+ 47  28  52	krypton-29 #2F1C34
+ 49  31  57	krypton-32 #311F39
+ 50  33  61	krypton-34 #32213D
+ 54  37  64	krypton-37 #362540
+ 57  38  62	krypton-40 #39263E
+ 58  38  61	krypton-42 #3A263D
+ 60  38  58	krypton-45 #3C263A
+ 61  38  56	krypton-47 #3D2638
+ 62  38  54	krypton-50 #3E2636
+ 64  38  52	krypton-53 #402634
+ 65  38  50	krypton-55 #412632
+ 66  39  48	krypton-58 #422730
+ 67  39  46	krypton-60 #43272E
+ 69  40  45	krypton-63 #45282D
+ 70  40  44	krypton-65 #46282C
+ 72  41  43	krypton-68 #48292B
+ 74  43  42	krypton-71 #4A2B2A
+ 76  44  41	krypton-73 #4C2C29
+ 78  45  40	krypton-76 #4E2D28
+ 80  47  40	krypton-78 #502F28
+ 83  48  40	krypton-81 #533028
+ 85  50  40	krypton-83 #553228
+ 88  52  39	krypton-86 #583427
+ 92  54  39	krypton-89 #5C3627
+ 94  55  38	krypton-91 #5E3726
+ 97  57  37	krypton-94 #613925
+100  58  37	krypton-96 #643A25
+103  59  35	krypton-99 #673B23
+106  60  34	krypton-101 #6A3C22
+110  61  32	krypton-104 #6E3D20
+113  62  29	krypton-107 #713E1D
+116  63  27	krypton-109 #743F1B
+120  64  24	krypton-112 #784018
+122  65  21	krypton-114 #7A4115
+126  66  18	krypton-117 #7E4212
+129  67  15	krypton-119 #81430F
+133  69  11	krypton-122 #85450B
+136  72   8	krypton-125 #884808
+139  74   6	krypton-127 #8B4A06
+142  77   6	krypton-130 #8E4D06
+143  79   6	krypton-132 #8F4F06
+146  83   7	krypton-135 #925307
+148  86   9	krypton-138 #945609
+149  89  11	krypton-140 #95590B
+151  92  14	krypton-143 #975C0E
+152  94  16	krypton-145 #985E10
+153  98  18	krypton-148 #996212
+154 100  20	krypton-150 #9A6414
+155 103  23	krypton-153 #9B6717
+156 107  26	krypton-156 #9C6B1A
+157 109  28	krypton-158 #9D6D1C
+158 112  30	krypton-161 #9E701E
+158 114  32	krypton-163 #9E7220
+159 117  35	krypton-166 #9F7523
+160 120  36	krypton-168 #A07824
+160 123  39	krypton-171 #A07B27
+161 126  41	krypton-174 #A17E29
+162 128  43	krypton-176 #A2802B
+162 131  45	krypton-179 #A2832D
+163 133  47	krypton-181 #A3852F
+163 137  49	krypton-184 #A38931
+164 139  51	krypton-186 #A48B33
+164 142  53	krypton-189 #A48E35
+165 145  55	krypton-192 #A59137
+165 148  56	krypton-194 #A59438
+166 151  58	krypton-197 #A6973A
+167 153  59	krypton-199 #A7993B
+167 157  61	krypton-202 #A79D3D
+168 159  62	krypton-204 #A89F3E
+169 163  63	krypton-207 #A9A33F
+169 167  65	krypton-210 #A9A741
+170 170  66	krypton-212 #AAAA42
+171 174  67	krypton-215 #ABAE43
+172 176  68	krypton-217 #ACB044
+173 181  69	krypton-220 #ADB545
+174 185  70	krypton-223 #AEB946
+175 188  71	krypton-225 #AFBC47
+176 193  72	krypton-228 #B0C148
+177 196  73	krypton-230 #B1C449
+178 201  74	krypton-233 #B2C94A
+179 204  75	krypton-235 #B3CC4B
+180 209  77	krypton-238 #B4D14D
+182 214  79	krypton-241 #B6D64F
+183 218  80	krypton-243 #B7DA50
+185 223  83	krypton-246 #B9DF53
+186 227  85	krypton-248 #BAE355
+187 232  88	krypton-251 #BBE858
+188 236  90	krypton-253 #BCEC5A
+190 242  94	krypton-256 #BEF25E

@@ -1,0 +1,104 @@
+GIMP Palette
+Name: silicon_dark 100 Swatches
+Columns: 1
+#
+245 228  12	silicon_dark-1 #F5E40C
+243 219   1	silicon_dark-4 #F3DB01
+241 213   0	silicon_dark-6 #F1D500
+236 203   0	silicon_dark-9 #ECCB00
+234 197   0	silicon_dark-11 #EAC500
+230 188   0	silicon_dark-14 #E6BC00
+227 183   0	silicon_dark-16 #E3B700
+223 174   0	silicon_dark-19 #DFAE00
+219 166   0	silicon_dark-22 #DBA600
+216 161   0	silicon_dark-24 #D8A100
+211 153   0	silicon_dark-27 #D39900
+209 148   0	silicon_dark-29 #D19400
+204 141   0	silicon_dark-32 #CC8D00
+201 136   0	silicon_dark-34 #C98800
+197 129   0	silicon_dark-37 #C58100
+194 122   0	silicon_dark-40 #C27A00
+191 117   0	silicon_dark-42 #BF7500
+188 111   0	silicon_dark-45 #BC6F00
+185 106   0	silicon_dark-47 #B96A00
+182 100   0	silicon_dark-50 #B66400
+178  94   0	silicon_dark-53 #B25E00
+175  89   0	silicon_dark-55 #AF5900
+170  83   0	silicon_dark-58 #AA5300
+168  78   0	silicon_dark-60 #A84E00
+163  71   0	silicon_dark-63 #A34700
+159  67   0	silicon_dark-65 #9F4300
+152  60   0	silicon_dark-68 #983C00
+143  54   0	silicon_dark-71 #8F3600
+136  50   0	silicon_dark-73 #883200
+125  47   2	silicon_dark-76 #7D2F02
+118  45   6	silicon_dark-78 #762D06
+108  43  10	silicon_dark-81 #6C2B0A
+102  41  13	silicon_dark-83 #66290D
+ 92  39  15	silicon_dark-86 #5C270F
+ 83  38  18	silicon_dark-89 #532612
+ 78  38  21	silicon_dark-91 #4E2615
+ 72  37  24	silicon_dark-94 #482518
+ 67  37  26	silicon_dark-96 #43251A
+ 61  36  28	silicon_dark-99 #3D241C
+ 57  35  29	silicon_dark-101 #39231D
+ 51  34  30	silicon_dark-104 #33221E
+ 46  32  31	silicon_dark-107 #2E201F
+ 43  31  32	silicon_dark-109 #2B1F20
+ 38  30  33	silicon_dark-112 #261E21
+ 34  29  34	silicon_dark-114 #221D22
+ 27  25  31	silicon_dark-117 #1B191F
+ 23  22  29	silicon_dark-119 #17161D
+ 15  17  23	silicon_dark-122 #0F1117
+  6   8  13	silicon_dark-125 #06080D
+  1   3   5	silicon_dark-127 #010305
+  0   3   0	silicon_dark-130 #000300
+  2   6   2	silicon_dark-132 #020602
+  9  15  10	silicon_dark-135 #090F0A
+ 13  20  14	silicon_dark-138 #0D140E
+ 15  23  16	silicon_dark-140 #0F1710
+ 17  27  19	silicon_dark-143 #111B13
+ 18  30  21	silicon_dark-145 #121E15
+ 20  34  23	silicon_dark-148 #142217
+ 21  37  24	silicon_dark-150 #152518
+ 23  42  27	silicon_dark-153 #172A1B
+ 25  47  29	silicon_dark-156 #192F1D
+ 26  51  30	silicon_dark-158 #1A331E
+ 28  56  33	silicon_dark-161 #1C3821
+ 30  60  34	silicon_dark-163 #1E3C22
+ 31  66  36	silicon_dark-166 #1F4224
+ 33  70  37	silicon_dark-168 #214625
+ 34  75  38	silicon_dark-171 #224B26
+ 36  81  39	silicon_dark-174 #245127
+ 37  85  40	silicon_dark-176 #255528
+ 39  91  41	silicon_dark-179 #275B29
+ 40  95  42	silicon_dark-181 #285F2A
+ 42 101  44	silicon_dark-184 #2A652C
+ 43 105  46	silicon_dark-186 #2B692E
+ 44 111  50	silicon_dark-189 #2C6F32
+ 46 117  54	silicon_dark-192 #2E7536
+ 47 121  58	silicon_dark-194 #2F793A
+ 49 127  64	silicon_dark-197 #317F40
+ 50 130  69	silicon_dark-199 #328245
+ 52 135  76	silicon_dark-202 #34874C
+ 54 139  81	silicon_dark-204 #368B51
+ 56 144  89	silicon_dark-207 #389059
+ 58 149  98	silicon_dark-210 #3A9562
+ 59 152 104	silicon_dark-212 #3B9868
+ 62 157 112	silicon_dark-215 #3E9D70
+ 63 160 118	silicon_dark-217 #3FA076
+ 66 165 127	silicon_dark-220 #42A57F
+ 69 170 136	silicon_dark-223 #45AA88
+ 70 174 142	silicon_dark-225 #46AE8E
+ 73 179 151	silicon_dark-228 #49B397
+ 75 183 157	silicon_dark-230 #4BB79D
+ 77 189 167	silicon_dark-233 #4DBDA7
+ 77 194 173	silicon_dark-235 #4DC2AD
+ 77 201 181	silicon_dark-238 #4DC9B5
+ 74 210 189	silicon_dark-241 #4AD2BD
+ 71 215 194	silicon_dark-243 #47D7C2
+ 65 224 201	silicon_dark-246 #41E0C9
+ 59 230 205	silicon_dark-248 #3BE6CD
+ 47 239 212	silicon_dark-251 #2FEFD4
+ 36 245 216	silicon_dark-253 #24F5D8
+  3 255 224	silicon_dark-256 #03FFE0
