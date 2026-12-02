@@ -11,7 +11,7 @@ Created on Thu Mar  5 10:43:56 2026
 
 import numpy as np
 from .font import use_nunito
-from .loader import load_hex, _normalize_name
+from .loader import load_hex, load_rgb, _normalize_name
 import matplotlib.pyplot as plt
 import matplotlib.colors as mcolors
 from matplotlib.patches import FancyBboxPatch
@@ -29,7 +29,7 @@ def _parse_name(name):
 # --- For building colormap
 def _build_cmap(name, N=256, reverse=False):
     base_name, auto_reverse = _parse_name(name)
-    colors = load_hex(base_name)
+    colors = load_rgb(base_name)
     if reverse or auto_reverse:
         colors = colors[::-1]
     display_name = _normalize_name(base_name)
@@ -203,8 +203,8 @@ def pal_multiseq(name1, name2, N=256, reverse1=False, reverse2=False):
     if base2.lower() not in sequential:
         raise ValueError(f"{name2} is not a sequential palette!")
 
-    colors1 = np.array([mcolors.to_rgb(c) for c in load_hex(base1)])
-    colors2 = np.array([mcolors.to_rgb(c) for c in load_hex(base2)])
+    colors1 = np.asarray(load_rgb(base1), dtype=float)
+    colors2 = np.asarray(load_rgb(base2), dtype=float)
 
     if reverse1 or auto_reverse1:
         colors1 = colors1[::-1]

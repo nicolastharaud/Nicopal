@@ -9,14 +9,12 @@ Created on Wed Mar 11 01:46:20 2026
 /_/ /_/_/\___/\____/T
 """
 
-"""
-Nicopal Version Information
-"""
+# Nicopal Version Informations
 
 version = """\
 +---------------------------------------------------+
 | Package  : Nicopal                                |
-| Version  : 1.0.0                                  |
+| Version  : 1.0.1                                  |
 | Author   : Nicolas Tharaud                        |
 | Mail     : nicolas.tharaud@lsce.ipsl.fr           |
 | Citation : This work uses the Nicopal colour      |

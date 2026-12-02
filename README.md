@@ -2,8 +2,7 @@
 [![PyPI](https://img.shields.io/pypi/v/nicopal)](https://pypi.org/project/nicopal/)
 ![Python](https://img.shields.io/pypi/pyversions/nicopal)
 [![License](https://img.shields.io/pypi/l/nicopal)](https://github.com/nicolastharaud/Nicopal/blob/main/LICENSE.md)
-![Colorblind Friendly](https://img.shields.io/badge/colorblind-friendly-CC79A7)
-
+![Colorblind Friendly](https://img.shields.io/badge/Colorblind-Friendly-CC79A7)
 
 ## 1. Context
 **Nicopal** provides perceptually uniform and colour-vision-deficiency-friendly colour palettes for scientific data visualisation. Inspired by the work of **Fabio Crameri** [1], these palettes are designed to represent data as faithfully as possible. They comprise both palettes specifically developed for particular types of colour vision deficiency and palettes that are perceptually accessible across the full spectrum of colour vision. Their design follows the perceptual uniformity guidelines of **Peter Kovesi** [2] and uses the colour-vision deficiency simulation model of **Machado et al.** [3]. They are also part of the broader effort, initiated as early as 2004 by **Light & Bartlein** [4], to move away from rainbow-type colourmaps, which are known to introduce perceptual artefacts and mislead interpretation.

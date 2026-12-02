@@ -10,7 +10,6 @@ Created on Thu Mar  5 10:34:46 2026
 """
 
 import json
-import pickle
 import importlib.resources as pkg_resources
 from .exceptions import Error
 
@@ -48,20 +47,6 @@ def load_rgb(name):
     filename = find_file(clean, "_rgb.json")
     with pkg_resources.open_text("nicopal.data", filename) as f:
         return json.load(f)
-
-
-_CACHE = {}
-
-
-def load_cmap(name):
-    clean = _normalize_name(name)
-    if clean in _CACHE:
-        return _CACHE[clean]
-    filename = find_file(clean, "_cmap.pkl")
-    with pkg_resources.open_binary("nicopal.data", filename) as f:
-        cmap = pickle.load(f)
-    _CACHE[clean] = cmap
-    return cmap
 
     
     
