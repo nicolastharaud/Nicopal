@@ -28,6 +28,7 @@ Nicopal is a Python package containing 32 colour palettes – 20 sequentials, 10
 
 The use of colours in academic research is pivotal to visualize data, share results with peers or the general audience. However, the perception of a scientific figure can vary from a person to another due to different chromatic vision. Approximatively 200 million people in the world are affected by a CVD (2 – 8% of the male population, 0.4 – 0.8% of the female population for a red-green CVD) [@machado2009]. Articles with inappropriate CVD-friendly colours – using for instance rainbow or red-green colour palettes – remain common in the scientific literature [@crameri2020; @stoelzle2021]. 
 Three types of CVD can be defined: protan, deutan and tritan respectively corresponding to red, green and blue deficiency. Besides, the severity of a CVD (from weak to total) varies from one person to another. Efforts have been made to create “colourblind-friendly” palettes, but CVD levels vary widely and someone with blue issues will not see the same thing as someone with red issues (Figure 2). 
+
 The Nicopal colour palettes have been designed with a dual purpose in mind: 
 
 -	To make available a majority of colour palettes that are readable by most CVD people.  
